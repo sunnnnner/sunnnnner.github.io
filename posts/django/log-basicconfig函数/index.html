@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="学无止境,hugo,python,go,java,linux,mysql,redis,nginx,git,github,linux,mysql,redis,nginx,git,github,微服务,个人博客"
+  />
+  
+    
+      <title>Python Logging 完整指南 | 学无止境</title>
+    
+  
+  <link rel="stylesheet" href="/css/reset.css"/>
+  <link rel="stylesheet" href="/css/font.css"/>
+  <link rel="stylesheet" href="/css/smigle.css"/>
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+</head>
+
+  <body>
+    <div id="root">
+      <header>
+  <div id="brand">
+    <a class="icon-link" href="https://sunnnnner.github.io/">
+      <img
+        class="icon"
+        src="/images/brandIcon.svg"
+      />
+    </a>
+    <div class="text">
+      <a href="https://sunnnnner.github.io/"><h1>学无止境</h1></a>
+      <h3>少年辛苦终身事,莫向光阴惰寸功。——唐·杜荀鹤《题弟侄书堂》</h3>
+    </div>
+  </div>
+  <nav>
+    
+      
+        
+        <a href="/posts/"><b>主页</b></a>
+      
+         | 
+        <a href="/categories/"><b>类别</b></a>
+      
+         | 
+        <a href="/tags/"><b>标签</b></a>
+      
+    
+  </nav>
+  <hr />
+</header>
+
+      <div id="content">
+        
+  <main>
+    <article>
+      <h1 class="title">Python Logging 完整指南</h1>
+      
+      <div class="post-meta">
+  <strong>
+    <span>Posted on</span>
+    <time>05.12.2019</time>
+    <span>in</span>
+    
+      <a href="/categories/python">python</a>
+  </strong>
+  <span> • 255 words</span>
+  <span> • 2 minute read</span>
+  
+  
+    <div>
+      <span>Tags:</span>
+      
+        <a href="/tags/%E5%86%85%E7%BD%AE%E5%87%BD%E6%95%B0">内置函数</a>
+    </div>
+  
+</div>
+
+      <div class="content"><h2 id="1-logging-基础概念">1. Logging 基础概念</h2>
+<h3 id="11-为什么使用-logging">1.1 为什么使用 Logging</h3>
+<table>
+	<thead>
+			<tr>
+					<th>特性</th>
+					<th>Print</th>
+					<th>Logging</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>输出控制</td>
+					<td>无法控制</td>
+					<td>可设置日志级别</td>
+			</tr>
+			<tr>
+					<td>输出目标</td>
+					<td>标准输出</td>
+					<td>多种输出方式</td>
+			</tr>
+			<tr>
+					<td>格式化</td>
+					<td>基础格式化</td>
+					<td>丰富的格式化选项</td>
+			</tr>
+			<tr>
+					<td>线程安全</td>
+					<td>否</td>
+					<td>是</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="12-核心组件">1.2 核心组件</h3>
+<ol>
+<li>Logger: 日志记录器</li>
+<li>Handler: 日志处理器</li>
+<li>Filter: 日志过滤器</li>
+<li>Formatter: 日志格式化器</li>
+</ol>
+<h2 id="2-配置方法">2. 配置方法</h2>
+<h3 id="21-基础配置">2.1 基础配置</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> logging
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>logging<span style="color:#f92672">.</span>basicConfig(
+</span></span><span style="display:flex;"><span>    filename<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;app.log&#34;</span>,
+</span></span><span style="display:flex;"><span>    filemode<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;w&#34;</span>,
+</span></span><span style="display:flex;"><span>    format<span style="color:#f92672">=</span><span style="color:#e6db74">&#34;</span><span style="color:#e6db74">%(asctime)s</span><span style="color:#e6db74"> - </span><span style="color:#e6db74">%(name)s</span><span style="color:#e6db74"> - </span><span style="color:#e6db74">%(levelname)s</span><span style="color:#e6db74"> - </span><span style="color:#e6db74">%(message)s</span><span style="color:#e6db74">&#34;</span>,
+</span></span><span style="display:flex;"><span>    level<span style="color:#f92672">=</span>logging<span style="color:#f92672">.</span>INFO
+</span></span><span style="display:flex;"><span>)
+</span></span></code></pre></div><h3 id="22-文件配置">2.2 文件配置</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> logging.config
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 使用配置文件</span>
+</span></span><span style="display:flex;"><span>logging<span style="color:#f92672">.</span>config<span style="color:#f92672">.</span>fileConfig(<span style="color:#e6db74">&#39;logging.conf&#39;</span>, 
+</span></span><span style="display:flex;"><span>    defaults<span style="color:#f92672">=</span><span style="color:#66d9ef">None</span>,
+</span></span><span style="display:flex;"><span>    disable_existing_loggers<span style="color:#f92672">=</span><span style="color:#66d9ef">False</span>
+</span></span><span style="display:flex;"><span>)
+</span></span></code></pre></div><h3 id="23-字典配置">2.3 字典配置</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> logging.config
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>config_dict <span style="color:#f92672">=</span> {
+</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#39;version&#39;</span>: <span style="color:#ae81ff">1</span>,
+</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#39;formatters&#39;</span>: {
+</span></span><span style="display:flex;"><span>        <span style="color:#e6db74">&#39;standard&#39;</span>: {
+</span></span><span style="display:flex;"><span>            <span style="color:#e6db74">&#39;format&#39;</span>: <span style="color:#e6db74">&#39;</span><span style="color:#e6db74">%(asctime)s</span><span style="color:#e6db74"> [</span><span style="color:#e6db74">%(levelname)s</span><span style="color:#e6db74">] </span><span style="color:#e6db74">%(name)s</span><span style="color:#e6db74">: </span><span style="color:#e6db74">%(message)s</span><span style="color:#e6db74">&#39;</span>
+</span></span><span style="display:flex;"><span>        },
+</span></span><span style="display:flex;"><span>    },
+</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#39;handlers&#39;</span>: {
+</span></span><span style="display:flex;"><span>        <span style="color:#e6db74">&#39;default&#39;</span>: {
+</span></span><span style="display:flex;"><span>            <span style="color:#e6db74">&#39;level&#39;</span>: <span style="color:#e6db74">&#39;INFO&#39;</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#e6db74">&#39;formatter&#39;</span>: <span style="color:#e6db74">&#39;standard&#39;</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#e6db74">&#39;class&#39;</span>: <span style="color:#e6db74">&#39;logging.StreamHandler&#39;</span>,
+</span></span><span style="display:flex;"><span>        },
+</span></span><span style="display:flex;"><span>    },
+</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#39;loggers&#39;</span>: {
+</span></span><span style="display:flex;"><span>        <span style="color:#e6db74">&#39;&#39;</span>: {
+</span></span><span style="display:flex;"><span>            <span style="color:#e6db74">&#39;handlers&#39;</span>: [<span style="color:#e6db74">&#39;default&#39;</span>],
+</span></span><span style="display:flex;"><span>            <span style="color:#e6db74">&#39;level&#39;</span>: <span style="color:#e6db74">&#39;INFO&#39;</span>,
+</span></span><span style="display:flex;"><span>            <span style="color:#e6db74">&#39;propagate&#39;</span>: <span style="color:#66d9ef">True</span>
+</span></span><span style="display:flex;"><span>        }
+</span></span><span style="display:flex;"><span>    }
+</span></span><span style="display:flex;"><span>}
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>logging<span style="color:#f92672">.</span>config<span style="color:#f92672">.</span>dictConfig(config_dict)
+</span></span></code></pre></div><h2 id="3-日志级别">3. 日志级别</h2>
+<h3 id="31-级别定义">3.1 级别定义</h3>
+<table>
+	<thead>
+			<tr>
+					<th>级别</th>
+					<th>数值</th>
+					<th>使用场景</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>DEBUG</td>
+					<td>10</td>
+					<td>详细调试信息</td>
+			</tr>
+			<tr>
+					<td>INFO</td>
+					<td>20</td>
+					<td>确认程序按预期运行</td>
+			</tr>
+			<tr>
+					<td>WARNING</td>
+					<td>30</td>
+					<td>警告信息（默认级别）</td>
+			</tr>
+			<tr>
+					<td>ERROR</td>
+					<td>40</td>
+					<td>错误信息</td>
+			</tr>
+			<tr>
+					<td>CRITICAL</td>
+					<td>50</td>
+					<td>严重错误信息</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="32-使用示例">3.2 使用示例</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>logging<span style="color:#f92672">.</span>debug(<span style="color:#e6db74">&#39;调试信息&#39;</span>)
+</span></span><span style="display:flex;"><span>logging<span style="color:#f92672">.</span>info(<span style="color:#e6db74">&#39;正常信息&#39;</span>)
+</span></span><span style="display:flex;"><span>logging<span style="color:#f92672">.</span>warning(<span style="color:#e6db74">&#39;警告信息&#39;</span>)
+</span></span><span style="display:flex;"><span>logging<span style="color:#f92672">.</span>error(<span style="color:#e6db74">&#39;错误信息&#39;</span>)
+</span></span><span style="display:flex;"><span>logging<span style="color:#f92672">.</span>critical(<span style="color:#e6db74">&#39;严重错误&#39;</span>)
+</span></span></code></pre></div><h2 id="4-handler-类型">4. Handler 类型</h2>
+<h3 id="41-常用handler">4.1 常用Handler</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#75715e"># 文件处理器</span>
+</span></span><span style="display:flex;"><span>file_handler <span style="color:#f92672">=</span> logging<span style="color:#f92672">.</span>FileHandler(<span style="color:#e6db74">&#39;app.log&#39;</span>)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 流处理器</span>
+</span></span><span style="display:flex;"><span>stream_handler <span style="color:#f92672">=</span> logging<span style="color:#f92672">.</span>StreamHandler()
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 轮转文件处理器</span>
+</span></span><span style="display:flex;"><span>rotating_handler <span style="color:#f92672">=</span> logging<span style="color:#f92672">.</span>handlers<span style="color:#f92672">.</span>RotatingFileHandler(
+</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#39;app.log&#39;</span>,
+</span></span><span style="display:flex;"><span>    maxBytes<span style="color:#f92672">=</span><span style="color:#ae81ff">1024</span><span style="color:#f92672">*</span><span style="color:#ae81ff">1024</span>,  <span style="color:#75715e"># 1MB</span>
+</span></span><span style="display:flex;"><span>    backupCount<span style="color:#f92672">=</span><span style="color:#ae81ff">5</span>
+</span></span><span style="display:flex;"><span>)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 定时轮转处理器</span>
+</span></span><span style="display:flex;"><span>time_handler <span style="color:#f92672">=</span> logging<span style="color:#f92672">.</span>handlers<span style="color:#f92672">.</span>TimedRotatingFileHandler(
+</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#39;app.log&#39;</span>,
+</span></span><span style="display:flex;"><span>    when<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;midnight&#39;</span>,
+</span></span><span style="display:flex;"><span>    interval<span style="color:#f92672">=</span><span style="color:#ae81ff">1</span>,
+</span></span><span style="display:flex;"><span>    backupCount<span style="color:#f92672">=</span><span style="color:#ae81ff">7</span>
+</span></span><span style="display:flex;"><span>)
+</span></span></code></pre></div><h3 id="42-高级handler">4.2 高级Handler</h3>
+<ul>
+<li>SocketHandler: TCP/IP输出</li>
+<li>SMTPHandler: 邮件输出</li>
+<li>HTTPHandler: HTTP输出</li>
+<li>SysLogHandler: 系统日志输出</li>
+</ul>
+<h2 id="5-格式化配置">5. 格式化配置</h2>
+<h3 id="51-格式化字段">5.1 格式化字段</h3>
+<table>
+	<thead>
+			<tr>
+					<th>字段</th>
+					<th>说明</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>%(asctime)s</td>
+					<td>时间戳</td>
+			</tr>
+			<tr>
+					<td>%(levelname)s</td>
+					<td>日志级别名称</td>
+			</tr>
+			<tr>
+					<td>%(filename)s</td>
+					<td>文件名</td>
+			</tr>
+			<tr>
+					<td>%(funcName)s</td>
+					<td>函数名</td>
+			</tr>
+			<tr>
+					<td>%(lineno)d</td>
+					<td>行号</td>
+			</tr>
+			<tr>
+					<td>%(message)s</td>
+					<td>日志信息</td>
+			</tr>
+			<tr>
+					<td>%(thread)d</td>
+					<td>线程ID</td>
+			</tr>
+			<tr>
+					<td>%(threadName)s</td>
+					<td>线程名称</td>
+			</tr>
+			<tr>
+					<td>%(process)d</td>
+					<td>进程ID</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="52-完整配置示例">5.2 完整配置示例</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> logging
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>logging<span style="color:#f92672">.</span>basicConfig(
+</span></span><span style="display:flex;"><span>    level<span style="color:#f92672">=</span>logging<span style="color:#f92672">.</span>INFO,
+</span></span><span style="display:flex;"><span>    format<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;</span><span style="color:#e6db74">%(asctime)s</span><span style="color:#e6db74"> </span><span style="color:#e6db74">%(filename)s</span><span style="color:#e6db74">[line:</span><span style="color:#e6db74">%(lineno)d</span><span style="color:#e6db74">] </span><span style="color:#e6db74">%(levelname)s</span><span style="color:#e6db74"> </span><span style="color:#e6db74">%(message)s</span><span style="color:#e6db74">&#39;</span>,
+</span></span><span style="display:flex;"><span>    datefmt<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;%Y-%m-</span><span style="color:#e6db74">%d</span><span style="color:#e6db74"> %H:%M:%S&#39;</span>,
+</span></span><span style="display:flex;"><span>    filename<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;app.log&#39;</span>,
+</span></span><span style="display:flex;"><span>    filemode<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;a&#39;</span>,
+</span></span><span style="display:flex;"><span>    encoding<span style="color:#f92672">=</span><span style="color:#e6db74">&#39;utf-8&#39;</span>
+</span></span><span style="display:flex;"><span>)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 添加控制台输出</span>
+</span></span><span style="display:flex;"><span>console <span style="color:#f92672">=</span> logging<span style="color:#f92672">.</span>StreamHandler()
+</span></span><span style="display:flex;"><span>console<span style="color:#f92672">.</span>setLevel(logging<span style="color:#f92672">.</span>INFO)
+</span></span><span style="display:flex;"><span>formatter <span style="color:#f92672">=</span> logging<span style="color:#f92672">.</span>Formatter(<span style="color:#e6db74">&#39;</span><span style="color:#e6db74">%(name)-12s</span><span style="color:#e6db74">: </span><span style="color:#e6db74">%(levelname)-8s</span><span style="color:#e6db74"> </span><span style="color:#e6db74">%(message)s</span><span style="color:#e6db74">&#39;</span>)
+</span></span><span style="display:flex;"><span>console<span style="color:#f92672">.</span>setFormatter(formatter)
+</span></span><span style="display:flex;"><span>logging<span style="color:#f92672">.</span>getLogger(<span style="color:#e6db74">&#39;&#39;</span>)<span style="color:#f92672">.</span>addHandler(console)
+</span></span></code></pre></div><h2 id="6-最佳实践">6. 最佳实践</h2>
+<h3 id="61-日志配置建议">6.1 日志配置建议</h3>
+<ol>
+<li>使用模块级别的logger</li>
+<li>合理设置日志级别</li>
+<li>实现日志轮转</li>
+<li>添加适当的上下文信息</li>
+</ol>
+<h3 id="62-性能考虑">6.2 性能考虑</h3>
+<ol>
+<li>使用 lazy logging</li>
+<li>合理设置缓冲区大小</li>
+<li>避免频繁打开关闭文件</li>
+<li>使用异步日志处理</li>
+</ol>
+<h3 id="63-安全建议">6.3 安全建议</h3>
+<ol>
+<li>注意日志文件权限</li>
+<li>避免记录敏感信息</li>
+<li>实现日志备份策略</li>
+<li>监控日志大小</li>
+</ol></div>
+    </article>
+  </main>
+
+      </div>
+      <footer>
+  <hr />
+  
+  <p class="copyright">
+    Copyright © 2026
+    <a href="https://sunnnnner.github.io/"><strong>Blog Author</strong></a>.
+    This work is licensed under the
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> license.
+  </p>
+  <p class="builtWith">
+    备案号:
+    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2022023134号-1</a>
+  </p>
+</footer>
+
+    </div>
+  </body>
+</html>

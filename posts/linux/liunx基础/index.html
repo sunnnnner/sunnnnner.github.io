@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="学无止境,hugo,python,go,java,linux,mysql,redis,nginx,git,github,linux,mysql,redis,nginx,git,github,微服务,个人博客"
+  />
+  
+    
+      <title>Linux操作系统概述 | 学无止境</title>
+    
+  
+  <link rel="stylesheet" href="/css/reset.css"/>
+  <link rel="stylesheet" href="/css/font.css"/>
+  <link rel="stylesheet" href="/css/smigle.css"/>
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+</head>
+
+  <body>
+    <div id="root">
+      <header>
+  <div id="brand">
+    <a class="icon-link" href="https://sunnnnner.github.io/">
+      <img
+        class="icon"
+        src="/images/brandIcon.svg"
+      />
+    </a>
+    <div class="text">
+      <a href="https://sunnnnner.github.io/"><h1>学无止境</h1></a>
+      <h3>少年辛苦终身事,莫向光阴惰寸功。——唐·杜荀鹤《题弟侄书堂》</h3>
+    </div>
+  </div>
+  <nav>
+    
+      
+        
+        <a href="/posts/"><b>主页</b></a>
+      
+         | 
+        <a href="/categories/"><b>类别</b></a>
+      
+         | 
+        <a href="/tags/"><b>标签</b></a>
+      
+    
+  </nav>
+  <hr />
+</header>
+
+      <div id="content">
+        
+  <main>
+    <article>
+      <h1 class="title">Linux操作系统概述</h1>
+      
+      <div class="post-meta">
+  <strong>
+    <span>Posted on</span>
+    <time>12.07.2021</time>
+    <span>in</span>
+    
+      <a href="/categories/liunx">liunx</a>
+  </strong>
+  <span> • 336 words</span>
+  <span> • 2 minute read</span>
+  
+  
+</div>
+
+      <div class="content"><h1 id="linux操作系统概述">Linux操作系统概述</h1>
+<h2 id="发展历史">发展历史</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#66d9ef">1.</span> UNIX诞生
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 1969年，Ken Thompson（肯·汤普逊）在贝尔实验室开发UNIX
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 最初用汇编语言编写
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 1973年，Dennis Ritchie（丹尼斯·里奇）开发C语言
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> Thompson和Ritchie用C语言重写UNIX，奠定现代操作系统基础
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">2.</span> UNIX分支
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> BSD（Berkeley Software Distribution）
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> FreeBSD
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> OpenBSD
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> NetBSD
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> System V
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> IBM AIX
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> Sun Solaris
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> HP-UX
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">3.</span> MINIX诞生
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> Andrew S. Tanenbaum开发
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 用于教学的类UNIX系统
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 启发了Linux的诞生
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">4.</span> Linux诞生
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 1991年，Linus Torvalds（林纳斯·托瓦兹）开发
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 最初只支持386处理器
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 开源社区共同开发，支持多种硬件平台
+</span></span></code></pre></div><h2 id="linux发行版">Linux发行版</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#66d9ef">1.</span> 主流发行版
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> Debian系：
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> Ubuntu
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> Debian
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> Linux Mint
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> Red Hat系：
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> Red Hat Enterprise Linux
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> CentOS
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> Fedora
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 其他：
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> SUSE Linux
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> Arch Linux
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> Gentoo
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">2.</span> 特点比较
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> Ubuntu：
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 用户友好
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 适合新手
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 桌面环境优秀
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> Red Hat：
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 企业级应用
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 稳定性好
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 技术支持完善
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> SUSE：
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 企业应用
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 系统管理工具完善
+</span></span></code></pre></div><h2 id="系统架构">系统架构</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#66d9ef">1.</span> 核心组件
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 内核（Kernel）：
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 系统核心程序
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 硬件资源管理
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 提供系统调用接口
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 进程调度
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 内存管理
+</span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">*</span> 文件系统
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">2.</span> 系统层次
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 硬件层
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 内核层
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> Shell层
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 应用层
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">3.</span> 重要概念
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 多用户
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 多任务
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 文件系统层次结构
+</span></span></code></pre></div><h2 id="基本命令语法">基本命令语法</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#66d9ef">1.</span> 路径相关
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> cd /     # 切换到根目录
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> cd 或 cd ~  # 切换到用户家目录
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> cd ..    # 切换到上级目录
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> cd -     # 切换到上次访问的目录
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> pwd      # 显示当前目录
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">2.</span> 特殊符号
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> /  # 根目录，目录分隔符
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> \  # 转义字符
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> -  # 命令选项标识符
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> _  # 文件名中的连接符
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> |  # 管道符，连接多个命令
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> &gt;  # 重定向输出符
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> &gt;&gt;  # 追加重定向
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> &amp;  # 后台运行
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> ;  # 命令分隔符
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">3.</span> 目录结构
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> /bin     # 基本命令目录
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> /boot    # 启动文件目录
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> /dev     # 设备文件目录
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> /etc     # 配置文件目录
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> /home    # 用户主目录
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> /lib     # 系统库文件
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> /root    # root用户主目录
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> /usr     # 应用程序目录
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> /var     # 变动文件目录
+</span></span></code></pre></div><h2 id="命令使用规范">命令使用规范</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#66d9ef">1.</span> 基本格式
+</span></span><span style="display:flex;"><span>command [options] [arguments]
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">2.</span> 命令类型
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 内部命令（Shell内置）
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 外部命令（独立的可执行文件）
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">3.</span> 常用操作
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 命令自动补全（Tab键）
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 命令历史（上下箭头）
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 命令别名（alias）
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">4.</span> 帮助获取
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> man command    # 查看命令手册
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> command --help # 查看命令帮助
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> info command   # 查看命令信息
+</span></span></code></pre></div><h2 id="重要概念">重要概念</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#66d9ef">1.</span> 权限控制
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 用户（User）
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 组（Group）
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 权限（Permission）：读、写、执行
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">2.</span> 进程管理
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 前台进程
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 后台进程
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 守护进程
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">3.</span> 文件系统
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 文件类型
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 挂载点
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 链接（软链接、硬链接）
+</span></span></code></pre></div><h2 id="安全性">安全性</h2>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-markdown" data-lang="markdown"><span style="display:flex;"><span><span style="color:#66d9ef">1.</span> 基本安全措施
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 用户认证
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 访问控制
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 系统日志
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 防火墙配置
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">2.</span> SELinux
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 强制访问控制
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 安全策略
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">-</span> 运行模式
+</span></span></code></pre></div></div>
+    </article>
+  </main>
+
+      </div>
+      <footer>
+  <hr />
+  
+  <p class="copyright">
+    Copyright © 2026
+    <a href="https://sunnnnner.github.io/"><strong>Blog Author</strong></a>.
+    This work is licensed under the
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> license.
+  </p>
+  <p class="builtWith">
+    备案号:
+    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2022023134号-1</a>
+  </p>
+</footer>
+
+    </div>
+  </body>
+</html>

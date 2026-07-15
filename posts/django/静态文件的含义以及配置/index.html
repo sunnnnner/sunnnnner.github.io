@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="学无止境,hugo,python,go,java,linux,mysql,redis,nginx,git,github,linux,mysql,redis,nginx,git,github,微服务,个人博客"
+  />
+  
+    
+      <title>Django静态文件的含义以及配置 | 学无止境</title>
+    
+  
+  <link rel="stylesheet" href="/css/reset.css"/>
+  <link rel="stylesheet" href="/css/font.css"/>
+  <link rel="stylesheet" href="/css/smigle.css"/>
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+</head>
+
+  <body>
+    <div id="root">
+      <header>
+  <div id="brand">
+    <a class="icon-link" href="https://sunnnnner.github.io/">
+      <img
+        class="icon"
+        src="/images/brandIcon.svg"
+      />
+    </a>
+    <div class="text">
+      <a href="https://sunnnnner.github.io/"><h1>学无止境</h1></a>
+      <h3>少年辛苦终身事,莫向光阴惰寸功。——唐·杜荀鹤《题弟侄书堂》</h3>
+    </div>
+  </div>
+  <nav>
+    
+      
+        
+        <a href="/posts/"><b>主页</b></a>
+      
+         | 
+        <a href="/categories/"><b>类别</b></a>
+      
+         | 
+        <a href="/tags/"><b>标签</b></a>
+      
+    
+  </nav>
+  <hr />
+</header>
+
+      <div id="content">
+        
+  <main>
+    <article>
+      <h1 class="title">Django静态文件的含义以及配置</h1>
+      
+      <div class="post-meta">
+  <strong>
+    <span>Posted on</span>
+    <time>10.10.2019</time>
+    <span>in</span>
+    
+      <a href="/categories/django">django</a>
+  </strong>
+  <span> • 238 words</span>
+  <span> • 2 minute read</span>
+  
+  
+    <div>
+      <span>Tags:</span>
+      
+        <a href="/tags/django-settings">django settings</a>
+    </div>
+  
+</div>
+
+      <div class="content"><h2 id="1-基本概念">1. 基本概念</h2>
+<h3 id="11-重要配置项">1.1 重要配置项</h3>
+<ul>
+<li><code>STATIC_URL</code>: 静态文件的URL访问路径</li>
+<li><code>STATIC_ROOT</code>: 静态文件收集的目标目录</li>
+<li><code>STATICFILES_DIRS</code>: 额外的静态文件目录列表</li>
+<li><code>STATICFILES_FINDERS</code>: 静态文件查找器配置</li>
+</ul>
+<h3 id="12-目录结构">1.2 目录结构</h3>
+<pre tabindex="0"><code>
+myproject/
+├── manage.py
+├── myproject/
+│   ├── __init__.py
+│   ├── settings.py
+│   ├── urls.py
+│   └── wsgi.py
+├── myapp/
+│   ├── static/
+│   │   └── myapp/
+│   │       ├── css/
+│   │       ├── js/
+│   │       └── images/
+│   └── templates/
+└── static/        # 收集后的静态文件目录
+</code></pre><h2 id="2-配置说明">2. 配置说明</h2>
+<h3 id="21-基础配置">2.1 基础配置</h3>
+<pre tabindex="0"><code>
+# settings.py
+
+# 静态文件URL前缀
+STATIC_URL = &#39;/static/&#39;
+
+# 静态文件收集目录
+STATIC_ROOT = os.path.join(BASE_DIR, &#39;static&#39;)
+
+# 额外的静态文件目录
+STATICFILES_DIRS = [
+    os.path.join(BASE_DIR, &#39;common_static&#39;),
+]
+
+# 静态文件查找器
+STATICFILES_FINDERS = [
+    &#39;django.contrib.staticfiles.finders.FileSystemFinder&#39;,
+    &#39;django.contrib.staticfiles.finders.AppDirectoriesFinder&#39;,
+]
+</code></pre><h3 id="22-url配置">2.2 URL配置</h3>
+<pre tabindex="0"><code>
+# urls.py
+from django.conf import settings
+from django.conf.urls.static import static
+
+urlpatterns = [
+    # ... 其他URL配置
+] + static(settings.STATIC_URL, document_root=settings.STATIC_ROOT)
+</code></pre><h2 id="3-静态文件收集">3. 静态文件收集</h2>
+<h3 id="31-收集命令">3.1 收集命令</h3>
+<pre tabindex="0"><code>
+# 收集所有静态文件
+python manage.py collectstatic
+
+# 清空后收集
+python manage.py collectstatic --clear
+
+# 交互式收集
+python manage.py collectstatic -i
+</code></pre><h3 id="32-注意事项">3.2 注意事项</h3>
+<ol>
+<li>确保每个应用的static目录结构正确</li>
+<li>static目录下建议使用应用名作为子目录</li>
+<li>避免静态文件命名冲突</li>
+<li>定期清理未使用的静态文件</li>
+</ol>
+<h2 id="4-开发环境配置">4. 开发环境配置</h2>
+<h3 id="41-调试模式">4.1 调试模式</h3>
+<pre tabindex="0"><code>
+# settings.py
+DEBUG = True
+
+if DEBUG:
+    STATICFILES_DIRS = [
+        os.path.join(BASE_DIR, &#39;static&#39;),
+    ]
+</code></pre><h3 id="42-生产环境配置">4.2 生产环境配置</h3>
+<pre tabindex="0"><code>
+# settings.py
+DEBUG = False
+
+STATIC_ROOT = os.path.join(BASE_DIR, &#39;static&#39;)
+STATIC_URL = &#39;/static/&#39;
+
+# 使用 WhiteNoise 处理静态文件
+MIDDLEWARE = [
+    &#39;whitenoise.middleware.WhiteNoiseMiddleware&#39;,
+    # ... 其他中间件
+]
+</code></pre><h2 id="5-常见问题解决">5. 常见问题解决</h2>
+<h3 id="51-静态文件无法访问">5.1 静态文件无法访问</h3>
+<pre tabindex="0"><code>
+# 检查项
+1. DEBUG 模式是否开启
+2. STATIC_URL 配置是否正确
+3. 是否执行了 collectstatic
+4. 文件权限是否正确
+</code></pre><h3 id="52-文件路径问题">5.2 文件路径问题</h3>
+<pre tabindex="0"><code>
+# 推荐的静态文件组织方式
+myapp/static/myapp/css/style.css
+myapp/static/myapp/js/script.js
+
+# 模板中引用
+{% load static %}
+&lt;link href=&#34;{% static &#39;myapp/css/style.css&#39; %}&#34; rel=&#34;stylesheet&#34;&gt;
+</code></pre><h2 id="6-最佳实践">6. 最佳实践</h2>
+<h3 id="61-目录组织">6.1 目录组织</h3>
+<ol>
+<li>使用应用名作为静态文件子目录</li>
+<li>按类型组织静态文件（css、js、images）</li>
+<li>使用有意义的文件名</li>
+</ol>
+<h3 id="62-性能优化">6.2 性能优化</h3>
+<ol>
+<li>使用静态文件缓存</li>
+<li>压缩静态文件</li>
+<li>使用CDN加速</li>
+<li>实现文件版本控制</li>
+</ol>
+<h3 id="63-安全建议">6.3 安全建议</h3>
+<ol>
+<li>限制上传文件类型</li>
+<li>设置适当的文件权限</li>
+<li>使用安全的文件存储方式</li>
+<li>定期清理临时文件</li>
+</ol></div>
+    </article>
+  </main>
+
+      </div>
+      <footer>
+  <hr />
+  
+  <p class="copyright">
+    Copyright © 2026
+    <a href="https://sunnnnner.github.io/"><strong>Blog Author</strong></a>.
+    This work is licensed under the
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> license.
+  </p>
+  <p class="builtWith">
+    备案号:
+    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2022023134号-1</a>
+  </p>
+</footer>
+
+    </div>
+  </body>
+</html>

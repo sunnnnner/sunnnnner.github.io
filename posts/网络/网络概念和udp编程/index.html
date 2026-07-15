@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="学无止境,hugo,python,go,java,linux,mysql,redis,nginx,git,github,linux,mysql,redis,nginx,git,github,微服务,个人博客"
+  />
+  
+    
+      <title>网络概念与UDP编程 | 学无止境</title>
+    
+  
+  <link rel="stylesheet" href="/css/reset.css"/>
+  <link rel="stylesheet" href="/css/font.css"/>
+  <link rel="stylesheet" href="/css/smigle.css"/>
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+</head>
+
+  <body>
+    <div id="root">
+      <header>
+  <div id="brand">
+    <a class="icon-link" href="https://sunnnnner.github.io/">
+      <img
+        class="icon"
+        src="/images/brandIcon.svg"
+      />
+    </a>
+    <div class="text">
+      <a href="https://sunnnnner.github.io/"><h1>学无止境</h1></a>
+      <h3>少年辛苦终身事,莫向光阴惰寸功。——唐·杜荀鹤《题弟侄书堂》</h3>
+    </div>
+  </div>
+  <nav>
+    
+      
+        
+        <a href="/posts/"><b>主页</b></a>
+      
+         | 
+        <a href="/categories/"><b>类别</b></a>
+      
+         | 
+        <a href="/tags/"><b>标签</b></a>
+      
+    
+  </nav>
+  <hr />
+</header>
+
+      <div id="content">
+        
+  <main>
+    <article>
+      <h1 class="title">网络概念与UDP编程</h1>
+      
+      <div class="post-meta">
+  <strong>
+    <span>Posted on</span>
+    <time>12.07.2022</time>
+    <span>in</span>
+    
+      <a href="/categories/python">python</a>
+  </strong>
+  <span> • 264 words</span>
+  <span> • 2 minute read</span>
+  
+  
+    <div>
+      <span>Tags:</span>
+      
+        <a href="/tags/socket">socket</a>
+    </div>
+  
+</div>
+
+      <div class="content"><h2 id="1-网络基础概念">1. 网络基础概念</h2>
+<h3 id="11-网络定义">1.1 网络定义</h3>
+<ul>
+<li>电路网络：由电子元件组成的信号传输系统</li>
+<li>三大网络：
+<ol>
+<li>电信网络</li>
+<li>有线电视网络</li>
+<li>计算机网络（互联网）</li>
+</ol>
+</li>
+</ul>
+<h3 id="12-网络层次">1.2 网络层次</h3>
+<pre tabindex="0"><code>
+网络体系结构：
+- 应用层
+- 传输层
+- 网际层（网络层）
+- 网络接口层（链路层）
+</code></pre><h2 id="2-本地服务器配置">2. 本地服务器配置</h2>
+<h3 id="21-快速启动http服务">2.1 快速启动HTTP服务</h3>
+<pre tabindex="0"><code>
+# Python 2
+python -m SimpleHTTPServer 8080
+
+# Python 3
+python -m http.server 8080
+
+# 访问地址
+http://127.0.0.1:8080  # 本机回环地址
+http://localhost:8080   # 本机域名
+</code></pre><h2 id="3-socket编程基础">3. Socket编程基础</h2>
+<h3 id="31-socket类型">3.1 Socket类型</h3>
+<pre tabindex="0"><code>
+import socket
+
+# 创建Socket对象
+# 本地进程通信
+unix_socket = socket.socket(socket.AF_UNIX)
+
+# 网络通信
+inet_socket = socket.socket(socket.AF_INET)
+
+# 协议类型
+tcp_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)  # TCP协议
+udp_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)   # UDP协议
+</code></pre><h3 id="32-socket地址族">3.2 Socket地址族</h3>
+<table>
+	<thead>
+			<tr>
+					<th>地址族</th>
+					<th>说明</th>
+					<th>用途</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>AF_UNIX</td>
+					<td>本地通信</td>
+					<td>同一台计算机进程间通信</td>
+			</tr>
+			<tr>
+					<td>AF_INET</td>
+					<td>IPv4网络</td>
+					<td>互联网通信</td>
+			</tr>
+			<tr>
+					<td>AF_INET6</td>
+					<td>IPv6网络</td>
+					<td>下一代互联网通信</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="4-udp通信">4. UDP通信</h2>
+<h3 id="41-udp特点">4.1 UDP特点</h3>
+<ol>
+<li>无连接通信协议</li>
+<li>支持广播发送</li>
+<li>数据包大小限制（64KB）</li>
+<li>不保证可靠传输</li>
+<li>不保证数据顺序</li>
+</ol>
+<h3 id="42-基本udp通信示例">4.2 基本UDP通信示例</h3>
+<pre tabindex="0"><code>
+import socket
+
+# 创建UDP Socket
+udp_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+
+# 绑定本地地址和端口
+local_addr = (&#39;&#39;, 8888)  # 空字符串表示本机所有IP
+udp_socket.bind(local_addr)
+
+# 发送数据
+target_addr = (&#39;192.168.1.100&#39;, 8888)
+message = &#34;Hello, UDP!&#34;
+udp_socket.sendto(message.encode(&#39;utf-8&#39;), target_addr)
+
+# 接收数据
+while True:
+    data, addr = udp_socket.recvfrom(1024)  # 缓冲区大小1024字节
+    print(f&#34;从{addr}接收到: {data.decode(&#39;utf-8&#39;)}&#34;)
+
+# 关闭Socket
+udp_socket.close()
+</code></pre><h3 id="43-端口绑定">4.3 端口绑定</h3>
+<pre tabindex="0"><code>
+# 服务端绑定固定端口
+server_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+server_socket.bind((&#39;&#39;, 80))  # 绑定80端口
+
+# 客户端使用随机端口
+client_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+# 系统自动分配端口
+</code></pre><h2 id="5-通信模式">5. 通信模式</h2>
+<h3 id="51-通信方式对比">5.1 通信方式对比</h3>
+<table>
+	<thead>
+			<tr>
+					<th>模式</th>
+					<th>特点</th>
+					<th>类比</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>单工</td>
+					<td>单向传输</td>
+					<td>广播</td>
+			</tr>
+			<tr>
+					<td>半双工</td>
+					<td>双向交替传输</td>
+					<td>对讲机</td>
+			</tr>
+			<tr>
+					<td>全双工</td>
+					<td>双向同时传输</td>
+					<td>电话</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="52-数据编解码">5.2 数据编解码</h3>
+<pre tabindex="0"><code>
+# 发送数据编码
+message = &#34;你好&#34;
+encoded_data = message.encode(&#39;utf-8&#39;)
+
+# 接收数据解码
+decoded_data = received_data.decode(&#39;utf-8&#39;)
+
+# 支持的编码
+encodings = [&#39;utf-8&#39;, &#39;gb2312&#39;, &#39;ascii&#39;]
+</code></pre><h2 id="6-最佳实践">6. 最佳实践</h2>
+<h3 id="61-socket编程建议">6.1 Socket编程建议</h3>
+<ol>
+<li>始终使用 with 语句管理socket</li>
+<li>设置适当的超时时间</li>
+<li>正确处理异常</li>
+<li>及时关闭不用的socket</li>
+</ol>
+<h3 id="62-示例代码">6.2 示例代码</h3>
+<pre tabindex="0"><code>
+import socket
+
+def create_udp_server(host=&#39;&#39;, port=8888):
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as server:
+        server.bind((host, port))
+        server.settimeout(60)  # 60秒超时
+        try:
+            while True:
+                data, addr = server.recvfrom(1024)
+                if not data:
+                    break
+                # 处理数据
+                process_data(data, addr)
+        except socket.timeout:
+            print(&#34;服务器超时&#34;)
+        except Exception as e:
+            print(f&#34;发生错误: {e}&#34;)
+</code></pre><h3 id="63-安全建议">6.3 安全建议</h3>
+<ol>
+<li>验证数据来源</li>
+<li>限制数据包大小</li>
+<li>实现超时机制</li>
+<li>做好错误处理</li>
+<li>考虑加密传输</li>
+</ol>
+</div>
+    </article>
+  </main>
+
+      </div>
+      <footer>
+  <hr />
+  
+  <p class="copyright">
+    Copyright © 2026
+    <a href="https://sunnnnner.github.io/"><strong>Blog Author</strong></a>.
+    This work is licensed under the
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> license.
+  </p>
+  <p class="builtWith">
+    备案号:
+    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2022023134号-1</a>
+  </p>
+</footer>
+
+    </div>
+  </body>
+</html>

@@ -1,0 +1,1004 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Posts on 学无止境</title>
+		<link>https://sunnnnner.github.io/posts/</link>
+		<description>Recent content in Posts on 学无止境</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 15 Jul 2026 10:14:02 +0800</lastBuildDate>
+		
+			<atom:link href="https://sunnnnner.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Python代码审查的Git Hook实现指南</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/python%E4%BB%A3%E7%A0%81%E5%AE%A1%E6%9F%A5%E7%9A%84git-hook%E5%AE%9E%E7%8E%B0%E6%8C%87%E5%8D%97/</link>
+				<pubDate>Thu, 16 Jan 2025 16:14:01 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/python%E4%BB%A3%E7%A0%81%E5%AE%A1%E6%9F%A5%E7%9A%84git-hook%E5%AE%9E%E7%8E%B0%E6%8C%87%E5%8D%97/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Redis高级操作</title>
+				<link>https://sunnnnner.github.io/posts/redis/redis%E9%AB%98%E7%BA%A7/</link>
+				<pubDate>Wed, 15 Jan 2025 16:13:30 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/redis/redis%E9%AB%98%E7%BA%A7/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Redis操作</title>
+				<link>https://sunnnnner.github.io/posts/redis/redis%E6%93%8D%E4%BD%9C/</link>
+				<pubDate>Wed, 15 Jan 2025 09:58:57 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/redis/redis%E6%93%8D%E4%BD%9C/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>分析FastApi中三种状态存储机制</title>
+				<link>https://sunnnnner.github.io/posts/fastapi/%E5%88%86%E6%9E%90fastapi%E4%B8%AD%E4%B8%89%E7%A7%8D%E7%8A%B6%E6%80%81%E5%AD%98%E5%82%A8%E6%9C%BA%E5%88%B6/</link>
+				<pubDate>Wed, 08 Jan 2025 15:06:15 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/fastapi/%E5%88%86%E6%9E%90fastapi%E4%B8%AD%E4%B8%89%E7%A7%8D%E7%8A%B6%E6%80%81%E5%AD%98%E5%82%A8%E6%9C%BA%E5%88%B6/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Docker Frp内网穿透教程</title>
+				<link>https://sunnnnner.github.io/posts/docker/docker-frp%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F%E6%95%99%E7%A8%8B/</link>
+				<pubDate>Fri, 11 Oct 2024 15:16:05 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/docker/docker-frp%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F%E6%95%99%E7%A8%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Tauri修复http跨域cors错误</title>
+				<link>https://sunnnnner.github.io/posts/rust/%E6%A1%86%E6%9E%B6/tauri/tauri%E4%BF%AE%E5%A4%8Dhttp%E8%B7%A8%E5%9F%9Fcors%E9%94%99%E8%AF%AF/</link>
+				<pubDate>Thu, 04 Jul 2024 13:49:59 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/rust/%E6%A1%86%E6%9E%B6/tauri/tauri%E4%BF%AE%E5%A4%8Dhttp%E8%B7%A8%E5%9F%9Fcors%E9%94%99%E8%AF%AF/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>如何解决rust-analyzer can not load sysroot</title>
+				<link>https://sunnnnner.github.io/posts/rust/%E5%9F%BA%E7%A1%80/%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3rust_analyzer-can-not-load-sysroot/</link>
+				<pubDate>Mon, 01 Jul 2024 16:51:17 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/rust/%E5%9F%BA%E7%A1%80/%E5%A6%82%E4%BD%95%E8%A7%A3%E5%86%B3rust_analyzer-can-not-load-sysroot/</guid>
+				<description>&lt;h1 id=&#34;通过运行以下命令进行安装rust-src&#34;&gt;通过运行以下命令进行安装：rust-src&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;rustup component add rust-src&lt;/code&gt;&lt;/li&gt;&#xA;&lt;li&gt;restart vscode rust-analyzer&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>微信定时自动发送消息</title>
+				<link>https://sunnnnner.github.io/posts/docker/%E5%BE%AE%E4%BF%A1%E5%AE%9A%E6%97%B6%E8%87%AA%E5%8A%A8%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF/</link>
+				<pubDate>Thu, 16 May 2024 16:51:17 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/docker/%E5%BE%AE%E4%BF%A1%E5%AE%9A%E6%97%B6%E8%87%AA%E5%8A%A8%E5%8F%91%E9%80%81%E6%B6%88%E6%81%AF/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Macos查看docker存储位置</title>
+				<link>https://sunnnnner.github.io/posts/docker/macos%E6%9F%A5%E7%9C%8Bdocker%E5%AD%98%E5%82%A8%E4%BD%8D%E7%BD%AE/</link>
+				<pubDate>Tue, 14 May 2024 16:29:30 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/docker/macos%E6%9F%A5%E7%9C%8Bdocker%E5%AD%98%E5%82%A8%E4%BD%8D%E7%BD%AE/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>新版docker Compose文件编写</title>
+				<link>https://sunnnnner.github.io/posts/docker/%E6%96%B0%E7%89%88docker-compose%E6%96%87%E4%BB%B6%E7%BC%96%E5%86%99/</link>
+				<pubDate>Sat, 11 May 2024 16:09:03 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/docker/%E6%96%B0%E7%89%88docker-compose%E6%96%87%E4%BB%B6%E7%BC%96%E5%86%99/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Tauri如何与actix Web结合</title>
+				<link>https://sunnnnner.github.io/posts/rust/%E6%A1%86%E6%9E%B6/tauri/tauri%E5%A6%82%E4%BD%95%E4%B8%8Eactix-web%E7%BB%93%E5%90%88/</link>
+				<pubDate>Sat, 11 May 2024 10:17:42 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/rust/%E6%A1%86%E6%9E%B6/tauri/tauri%E5%A6%82%E4%BD%95%E4%B8%8Eactix-web%E7%BB%93%E5%90%88/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Tauri Http连接池</title>
+				<link>https://sunnnnner.github.io/posts/rust/%E6%A1%86%E6%9E%B6/tauri/tauri-http%E8%BF%9E%E6%8E%A5%E6%B1%A0/</link>
+				<pubDate>Thu, 09 May 2024 14:04:05 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/rust/%E6%A1%86%E6%9E%B6/tauri/tauri-http%E8%BF%9E%E6%8E%A5%E6%B1%A0/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>免费的gpt服务器</title>
+				<link>https://sunnnnner.github.io/posts/other/%E5%85%8D%E8%B4%B9%E7%9A%84gpt%E6%9C%8D%E5%8A%A1%E5%99%A8/</link>
+				<pubDate>Wed, 13 Mar 2024 14:40:46 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/other/%E5%85%8D%E8%B4%B9%E7%9A%84gpt%E6%9C%8D%E5%8A%A1%E5%99%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Git 子模块（Submodule）管理指南</title>
+				<link>https://sunnnnner.github.io/posts/git/%E8%BF%9B%E9%98%B6/git-submodule%E6%9B%B4%E6%96%B0%E4%B8%BB%E4%BB%93%E5%BA%93/</link>
+				<pubDate>Wed, 13 Dec 2023 11:44:52 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/git/%E8%BF%9B%E9%98%B6/git-submodule%E6%9B%B4%E6%96%B0%E4%B8%BB%E4%BB%93%E5%BA%93/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Hugo创建markdown文件插入图像如何在网页显示</title>
+				<link>https://sunnnnner.github.io/posts/hugo/hugo%E5%88%9B%E5%BB%BAmarkdown%E6%96%87%E4%BB%B6%E6%8F%92%E5%85%A5%E5%9B%BE%E5%83%8F%E5%A6%82%E4%BD%95%E5%9C%A8%E7%BD%91%E9%A1%B5%E6%98%BE%E7%A4%BA/</link>
+				<pubDate>Fri, 10 Nov 2023 11:09:54 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/hugo/hugo%E5%88%9B%E5%BB%BAmarkdown%E6%96%87%E4%BB%B6%E6%8F%92%E5%85%A5%E5%9B%BE%E5%83%8F%E5%A6%82%E4%BD%95%E5%9C%A8%E7%BD%91%E9%A1%B5%E6%98%BE%E7%A4%BA/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>yolov8安装</title>
+				<link>https://sunnnnner.github.io/posts/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/yolov8/%E5%9F%BA%E7%A1%80/yolov8%E5%AE%89%E8%A3%85/</link>
+				<pubDate>Wed, 10 May 2023 10:52:21 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/yolov8/%E5%9F%BA%E7%A1%80/yolov8%E5%AE%89%E8%A3%85/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>vue-router路由</title>
+				<link>https://sunnnnner.github.io/posts/%E5%89%8D%E7%AB%AF/vue3/%E5%9F%BA%E7%A1%80/vue-router%E8%B7%AF%E7%94%B1/</link>
+				<pubDate>Wed, 19 Apr 2023 10:52:21 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E5%89%8D%E7%AB%AF/vue3/%E5%9F%BA%E7%A1%80/vue-router%E8%B7%AF%E7%94%B1/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>vue指令</title>
+				<link>https://sunnnnner.github.io/posts/%E5%89%8D%E7%AB%AF/vue3/%E5%9F%BA%E7%A1%80/vue%E6%8C%87%E4%BB%A4/</link>
+				<pubDate>Wed, 19 Apr 2023 10:52:21 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E5%89%8D%E7%AB%AF/vue3/%E5%9F%BA%E7%A1%80/vue%E6%8C%87%E4%BB%A4/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>typescript基础</title>
+				<link>https://sunnnnner.github.io/posts/%E5%89%8D%E7%AB%AF/typescript/%E5%9F%BA%E7%A1%80/%E5%9F%BA%E7%A1%80/</link>
+				<pubDate>Tue, 18 Apr 2023 10:52:21 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E5%89%8D%E7%AB%AF/typescript/%E5%9F%BA%E7%A1%80/%E5%9F%BA%E7%A1%80/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>python性能分析与数据结构</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/%E5%86%85%E7%BD%AE%E7%B1%BB%E5%9E%8B%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/</link>
+				<pubDate>Mon, 17 Apr 2023 10:52:21 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/%E5%86%85%E7%BD%AE%E7%B1%BB%E5%9E%8B%E6%80%A7%E8%83%BD%E5%88%86%E6%9E%90%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>算法效率</title>
+				<link>https://sunnnnner.github.io/posts/%E7%AE%97%E6%B3%95/%E5%9F%BA%E7%A1%80/%E7%AE%97%E6%B3%95%E7%9A%84%E6%95%88%E7%8E%87%E8%A1%A1%E9%87%8F/</link>
+				<pubDate>Sun, 16 Apr 2023 10:52:21 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E7%AE%97%E6%B3%95/%E5%9F%BA%E7%A1%80/%E7%AE%97%E6%B3%95%E7%9A%84%E6%95%88%E7%8E%87%E8%A1%A1%E9%87%8F/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>算法的提出</title>
+				<link>https://sunnnnner.github.io/posts/%E7%AE%97%E6%B3%95/%E5%9F%BA%E7%A1%80/%E7%AE%97%E6%B3%95%E7%9A%84%E6%8F%90%E5%87%BA/</link>
+				<pubDate>Sat, 15 Apr 2023 10:52:21 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E7%AE%97%E6%B3%95/%E5%9F%BA%E7%A1%80/%E7%AE%97%E6%B3%95%E7%9A%84%E6%8F%90%E5%87%BA/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>汇编基础</title>
+				<link>https://sunnnnner.github.io/posts/%E6%B1%87%E7%BC%96/%E5%9F%BA%E7%A1%80/</link>
+				<pubDate>Fri, 14 Apr 2023 10:52:21 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E6%B1%87%E7%BC%96/%E5%9F%BA%E7%A1%80/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>函数进行单元测试</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/%E5%87%BD%E6%95%B0%E8%BF%9B%E8%A1%8C%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95/</link>
+				<pubDate>Wed, 12 Apr 2023 15:46:40 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/%E5%87%BD%E6%95%B0%E8%BF%9B%E8%A1%8C%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>docker如何部署rudedesktop中继服务器</title>
+				<link>https://sunnnnner.github.io/posts/docker/docker%E9%83%A8%E7%BD%B2rust-desktop%E4%B8%AD%E7%BB%A7%E6%9C%8D%E5%8A%A1%E5%99%A8/</link>
+				<pubDate>Tue, 11 Apr 2023 15:46:40 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/docker/docker%E9%83%A8%E7%BD%B2rust-desktop%E4%B8%AD%E7%BB%A7%E6%9C%8D%E5%8A%A1%E5%99%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>列表字典去重求和</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/%E5%88%97%E8%A1%A8%E5%AD%97%E5%85%B8%E5%8E%BB%E9%87%8D%E6%B1%82%E5%92%8C/</link>
+				<pubDate>Sat, 11 Mar 2023 15:46:40 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/%E5%88%97%E8%A1%A8%E5%AD%97%E5%85%B8%E5%8E%BB%E9%87%8D%E6%B1%82%E5%92%8C/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python模板库mako语法</title>
+				<link>https://sunnnnner.github.io/posts/python/%E6%A8%A1%E5%9D%97/python%E8%8E%AB%E6%9D%BF%E5%9D%97mako%E8%AF%AD%E6%B3%95/</link>
+				<pubDate>Fri, 10 Mar 2023 15:46:40 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E6%A8%A1%E5%9D%97/python%E8%8E%AB%E6%9D%BF%E5%9D%97mako%E8%AF%AD%E6%B3%95/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>网络协议与抓包分析</title>
+				<link>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/tcp%E7%BC%96%E7%A8%8B/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:53 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/tcp%E7%BC%96%E7%A8%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title> MongoDB 完全指南</title>
+				<link>https://sunnnnner.github.io/posts/mongodb/%E5%9F%BA%E7%A1%80/mongodb%E5%9F%BA%E7%A1%80/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/mongodb/%E5%9F%BA%E7%A1%80/mongodb%E5%9F%BA%E7%A1%80/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title> Python异常处理机制详解</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A13-%E5%BC%82%E5%B8%B8/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A13-%E5%BC%82%E5%B8%B8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Linux 命令速查手册</title>
+				<link>https://sunnnnner.github.io/posts/linux/linux%E6%93%8D%E4%BD%9C%E4%BB%A3%E7%A0%81/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/linux/linux%E6%93%8D%E4%BD%9C%E4%BB%A3%E7%A0%81/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>MySQL关系查询与高级特性指南</title>
+				<link>https://sunnnnner.github.io/posts/mysql/mysql%E9%AB%98%E7%BA%A7/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/mysql/mysql%E9%AB%98%E7%BA%A7/</guid>
+				<description>&lt;hr&gt;</description>
+			</item>
+			<item>
+				<title>MySQL数据库管理指南</title>
+				<link>https://sunnnnner.github.io/posts/mysql/mysql/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/mysql/mysql/</guid>
+				<description>&lt;hr&gt;</description>
+			</item>
+			<item>
+				<title>MySQL查询语句指南</title>
+				<link>https://sunnnnner.github.io/posts/mysql/mysql%E6%9F%A5%E8%AF%A2/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/mysql/mysql%E6%9F%A5%E8%AF%A2/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>pygame</title>
+				<link>https://sunnnnner.github.io/posts/python/%E6%A8%A1%E5%9D%97/pygame%E6%A8%A1%E5%9D%97%E5%BA%94%E7%94%A8/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E6%A8%A1%E5%9D%97/pygame%E6%A8%A1%E5%9D%97%E5%BA%94%E7%94%A8/</guid>
+				<description>&lt;hr&gt;&#xA;&lt;h1 id=&#34;pygame&#34;&gt;pygame&lt;/h1&gt;&#xA;&lt;hr&gt;</description>
+			</item>
+			<item>
+				<title>PyMySQL 数据库操作指南</title>
+				<link>https://sunnnnner.github.io/posts/mysql/pymysql%E9%93%BE%E6%8E%A5/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/mysql/pymysql%E9%93%BE%E6%8E%A5/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>python 基础</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/python-%E5%9F%BA%E7%A1%80/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/python-%E5%9F%BA%E7%A1%80/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>python：函数</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E5%87%BD%E6%95%B0/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E5%87%BD%E6%95%B0/</guid>
+				<description>&lt;hr&gt;&#xA;&lt;h3 id=&#34;函数&#34;&gt;函数&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;1、常使用的模块&lt;/li&gt;&#xA;&lt;li&gt;2、模块的代码比较多&lt;/li&gt;&#xA;&lt;li&gt;3、具有独立功能的代码块组织为一个小模块，这就是函数&lt;/li&gt;&#xA;&lt;li&gt;4、函数的优点：提高代码的复用性，提高代码的可维护性&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>python元祖与字典</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E5%85%83%E7%A5%96%E4%B8%8E%E5%AD%97%E5%85%B8/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E5%85%83%E7%A5%96%E4%B8%8E%E5%AD%97%E5%85%B8/</guid>
+				<description>&lt;h1 id=&#34;元祖&#34;&gt;元祖&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;code&gt;tuple（）&lt;/code&gt;定义元组&lt;/li&gt;&#xA;&lt;li&gt;元组中存放的数据可以使int,str list diec&lt;/li&gt;&#xA;&lt;li&gt;读取元组的值使用下标&lt;/li&gt;&#xA;&lt;li&gt;元组的修改和删除是不支持的&lt;/li&gt;&#xA;&lt;li&gt;但是列表支持修改a[0]=99元组不允许删除部分：remove pop del元组不能使用&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Python内存管理与垃圾回收机制详解</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/%E5%9E%83%E5%9C%BE%E5%9B%9E%E6%94%B6%E5%86%85%E5%BB%BA%E5%B1%9E%E6%80%A7%E5%92%8C%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/%E5%9E%83%E5%9C%BE%E5%9B%9E%E6%94%B6%E5%86%85%E5%BB%BA%E5%B1%9E%E6%80%A7%E5%92%8C%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/</guid>
+				<description>&lt;h1 id=&#34;垃圾回收&#34;&gt;垃圾回收&lt;/h1&gt;&#xA;&lt;hr&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;GC(Garbage collection)垃圾回收&lt;/li&gt;&#xA;&lt;li&gt;python采用的是引用计数机制为主，标记-2清楚和分代收集（隔代回收，分代回收）两种机制&#xA;为辅的策略&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>python判断语句</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E5%88%A4%E6%96%AD%E8%AF%AD%E5%8F%A5%E4%B8%8E%E5%BE%AA%E7%8E%AF/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E5%88%A4%E6%96%AD%E8%AF%AD%E5%8F%A5%E4%B8%8E%E5%BE%AA%E7%8E%AF/</guid>
+				<description>&lt;h1 id=&#34;if判断语句&#34;&gt;if判断语句&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;if 要判断的条件：&lt;/li&gt;&#xA;&lt;li&gt;条件成立时，要做的事情&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Python多线程编程指南</title>
+				<link>https://sunnnnner.github.io/posts/linux/liunx-%E7%BA%BF%E7%A8%8B/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/linux/liunx-%E7%BA%BF%E7%A8%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python多进程编程指南</title>
+				<link>https://sunnnnner.github.io/posts/linux/liunx%E7%BC%96%E7%A8%8B-%E8%BF%9B%E7%A8%8B/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/linux/liunx%E7%BC%96%E7%A8%8B-%E8%BF%9B%E7%A8%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>python字符串</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E5%AD%97%E7%AC%A6%E4%B8%B2/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E5%AD%97%E7%AC%A6%E4%B8%B2/</guid>
+				<description>&lt;h1 id=&#34;字符串&#34;&gt;字符串&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;name[0]  代表取第一个值的下标返回&lt;/li&gt;&#xA;&lt;li&gt;name[len(name)-1]代表取最后一个值并返回&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>python模块</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E6%A8%A1%E5%9D%97/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E6%A8%A1%E5%9D%97/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python设计模式详解</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1-%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1-%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/</guid>
+				<description>&lt;h1 id=&#34;设计模式&#34;&gt;设计模式&lt;/h1&gt;&#xA;&lt;hr&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;设计模式是高成次的方案，并不关心具体的实现细节&lt;/li&gt;&#xA;&lt;li&gt;比如算法和数据结构和网页。对应正在尝试解决问题，何种算法和数据结构最优，则是由软件工程师自己把握。&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Python面向对象编程详解</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1/</guid>
+				<description>&lt;ul&gt;&#xA;&lt;li&gt;object oriented programming&lt;/li&gt;&#xA;&lt;li&gt;OOP面向对象程序设计&lt;/li&gt;&#xA;&lt;li&gt;java C#只支持面向对象编程&lt;/li&gt;&#xA;&lt;li&gt;python既支持面向过程编程也支持面向对象编程&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Python面向对象高级特性详解</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A12--%E5%B0%81%E8%A3%85/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A12--%E5%B0%81%E8%A3%85/</guid>
+				<description>&lt;h1 id=&#34;类属性&#34;&gt;类属性&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;类属性写在类下面&lt;/li&gt;&#xA;&lt;li&gt;0、类属性可以通过：&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;pre&gt;&lt;code&gt;类名.属性  或者  对象名.属性&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;1、如何改变类属性的值&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;pre&gt;&lt;code&gt; 类的属性修改要通过类名.属性=新值来修改&#xA;&lt;/code&gt;&lt;/pre&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;2、如果有多个对象，类属性有什么变化&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Python高级特性：对象比较、拷贝机制与作用域</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/%E6%B7%B1%E6%B5%85%E6%8B%B7%E8%B4%9D/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/%E6%B7%B1%E6%B5%85%E6%8B%B7%E8%B4%9D/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python高级特性：生成器、迭代器、闭包与装饰器</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/%E7%94%9F%E6%88%90%E5%99%A8%E8%BF%AD%E4%BB%A3%E5%99%A8%E9%97%AD%E5%8C%85%E8%A3%85%E9%A5%B0%E5%99%A8/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/%E7%94%9F%E6%88%90%E5%99%A8%E8%BF%AD%E4%BB%A3%E5%99%A8%E9%97%AD%E5%8C%85%E8%A3%85%E9%A5%B0%E5%99%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ubuntu 命令行中文环境配置指南</title>
+				<link>https://sunnnnner.github.io/posts/linux/%E4%B9%8C%E7%8F%AD%E5%9B%BE%E5%91%BD%E4%BB%A4%E7%AC%A6%E5%AE%89%E8%A3%85%E4%B8%AD%E6%96%87%E7%8E%AF%E5%A2%83/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/linux/%E4%B9%8C%E7%8F%AD%E5%9B%BE%E5%91%BD%E4%BB%A4%E7%AC%A6%E5%AE%89%E8%A3%85%E4%B8%AD%E6%96%87%E7%8E%AF%E5%A2%83/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>WAP服务器</title>
+				<link>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/wap%E6%9C%8D%E5%8A%A1%E5%99%A8/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/wap%E6%9C%8D%E5%8A%A1%E5%99%A8/</guid>
+				<description>&lt;hr&gt;&#xA;&lt;h1 id=&#34;网络层复习&#34;&gt;网络层复习&lt;/h1&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;应用层：解决要传递什么数据&lt;/li&gt;&#xA;&lt;li&gt;传输层：解决如何传递数据，使用udp,tcp理解位快递公司&lt;/li&gt;&#xA;&lt;li&gt;网络层：定位目标的ip地址&lt;/li&gt;&#xA;&lt;li&gt;链路层：使用工具进行传输&lt;/li&gt;&#xA;&lt;li&gt;建立链接的三次握手&lt;/li&gt;&#xA;&lt;li&gt;数据传输&lt;/li&gt;&#xA;&lt;li&gt;断开链接的四次挥手&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>正则表达式</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F/</guid>
+				<description>&lt;hr&gt;</description>
+			</item>
+			<item>
+				<title>网络-并发服务器</title>
+				<link>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/%E7%BD%91%E7%BB%9C-%E5%B9%B6%E5%8F%91%E6%9C%8D%E5%8A%A1%E5%99%A8/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/%E7%BD%91%E7%BB%9C-%E5%B9%B6%E5%8F%91%E6%9C%8D%E5%8A%A1%E5%99%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>网络概念与UDP编程</title>
+				<link>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/%E7%BD%91%E7%BB%9C%E6%A6%82%E5%BF%B5%E5%92%8Cudp%E7%BC%96%E7%A8%8B/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/%E7%BD%91%E7%BB%9C%E6%A6%82%E5%BF%B5%E5%92%8Cudp%E7%BC%96%E7%A8%8B/</guid>
+				<description>&lt;h2 id=&#34;1-网络基础概念&#34;&gt;1. 网络基础概念&lt;/h2&gt;&#xA;&lt;h3 id=&#34;11-网络定义&#34;&gt;1.1 网络定义&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;电路网络：由电子元件组成的信号传输系统&lt;/li&gt;&#xA;&lt;li&gt;三大网络：&#xA;&lt;ol&gt;&#xA;&lt;li&gt;电信网络&lt;/li&gt;&#xA;&lt;li&gt;有线电视网络&lt;/li&gt;&#xA;&lt;li&gt;计算机网络（互联网）&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;12-网络层次&#34;&gt;1.2 网络层次&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;网络体系结构：&#xA;- 应用层&#xA;- 传输层&#xA;- 网际层（网络层）&#xA;- 网络接口层（链路层）&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;2-本地服务器配置&#34;&gt;2. 本地服务器配置&lt;/h2&gt;&#xA;&lt;h3 id=&#34;21-快速启动http服务&#34;&gt;2.1 快速启动HTTP服务&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;# Python 2&#xA;python -m SimpleHTTPServer 8080&#xA;&#xA;# Python 3&#xA;python -m http.server 8080&#xA;&#xA;# 访问地址&#xA;http://127.0.0.1:8080  # 本机回环地址&#xA;http://localhost:8080   # 本机域名&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;3-socket编程基础&#34;&gt;3. Socket编程基础&lt;/h2&gt;&#xA;&lt;h3 id=&#34;31-socket类型&#34;&gt;3.1 Socket类型&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;import socket&#xA;&#xA;# 创建Socket对象&#xA;# 本地进程通信&#xA;unix_socket = socket.socket(socket.AF_UNIX)&#xA;&#xA;# 网络通信&#xA;inet_socket = socket.socket(socket.AF_INET)&#xA;&#xA;# 协议类型&#xA;tcp_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)  # TCP协议&#xA;udp_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)   # UDP协议&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;32-socket地址族&#34;&gt;3.2 Socket地址族&lt;/h3&gt;&#xA;&lt;table&gt;&#xA;&#x9;&lt;thead&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;地址族&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;说明&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;用途&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/thead&gt;&#xA;&#x9;&lt;tbody&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;AF_UNIX&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;本地通信&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;同一台计算机进程间通信&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;AF_INET&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;IPv4网络&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;互联网通信&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;AF_INET6&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;IPv6网络&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;下一代互联网通信&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;4-udp通信&#34;&gt;4. UDP通信&lt;/h2&gt;&#xA;&lt;h3 id=&#34;41-udp特点&#34;&gt;4.1 UDP特点&lt;/h3&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;无连接通信协议&lt;/li&gt;&#xA;&lt;li&gt;支持广播发送&lt;/li&gt;&#xA;&lt;li&gt;数据包大小限制（64KB）&lt;/li&gt;&#xA;&lt;li&gt;不保证可靠传输&lt;/li&gt;&#xA;&lt;li&gt;不保证数据顺序&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h3 id=&#34;42-基本udp通信示例&#34;&gt;4.2 基本UDP通信示例&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;import socket&#xA;&#xA;# 创建UDP Socket&#xA;udp_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)&#xA;&#xA;# 绑定本地地址和端口&#xA;local_addr = (&amp;#39;&amp;#39;, 8888)  # 空字符串表示本机所有IP&#xA;udp_socket.bind(local_addr)&#xA;&#xA;# 发送数据&#xA;target_addr = (&amp;#39;192.168.1.100&amp;#39;, 8888)&#xA;message = &amp;#34;Hello, UDP!&amp;#34;&#xA;udp_socket.sendto(message.encode(&amp;#39;utf-8&amp;#39;), target_addr)&#xA;&#xA;# 接收数据&#xA;while True:&#xA;    data, addr = udp_socket.recvfrom(1024)  # 缓冲区大小1024字节&#xA;    print(f&amp;#34;从{addr}接收到: {data.decode(&amp;#39;utf-8&amp;#39;)}&amp;#34;)&#xA;&#xA;# 关闭Socket&#xA;udp_socket.close()&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;43-端口绑定&#34;&gt;4.3 端口绑定&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;# 服务端绑定固定端口&#xA;server_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)&#xA;server_socket.bind((&amp;#39;&amp;#39;, 80))  # 绑定80端口&#xA;&#xA;# 客户端使用随机端口&#xA;client_socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)&#xA;# 系统自动分配端口&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;5-通信模式&#34;&gt;5. 通信模式&lt;/h2&gt;&#xA;&lt;h3 id=&#34;51-通信方式对比&#34;&gt;5.1 通信方式对比&lt;/h3&gt;&#xA;&lt;table&gt;&#xA;&#x9;&lt;thead&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;模式&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;特点&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;类比&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/thead&gt;&#xA;&#x9;&lt;tbody&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;单工&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;单向传输&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;广播&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;半双工&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;双向交替传输&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;对讲机&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;全双工&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;双向同时传输&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;电话&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h3 id=&#34;52-数据编解码&#34;&gt;5.2 数据编解码&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;# 发送数据编码&#xA;message = &amp;#34;你好&amp;#34;&#xA;encoded_data = message.encode(&amp;#39;utf-8&amp;#39;)&#xA;&#xA;# 接收数据解码&#xA;decoded_data = received_data.decode(&amp;#39;utf-8&amp;#39;)&#xA;&#xA;# 支持的编码&#xA;encodings = [&amp;#39;utf-8&amp;#39;, &amp;#39;gb2312&amp;#39;, &amp;#39;ascii&amp;#39;]&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;6-最佳实践&#34;&gt;6. 最佳实践&lt;/h2&gt;&#xA;&lt;h3 id=&#34;61-socket编程建议&#34;&gt;6.1 Socket编程建议&lt;/h3&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;始终使用 with 语句管理socket&lt;/li&gt;&#xA;&lt;li&gt;设置适当的超时时间&lt;/li&gt;&#xA;&lt;li&gt;正确处理异常&lt;/li&gt;&#xA;&lt;li&gt;及时关闭不用的socket&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h3 id=&#34;62-示例代码&#34;&gt;6.2 示例代码&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;import socket&#xA;&#xA;def create_udp_server(host=&amp;#39;&amp;#39;, port=8888):&#xA;    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as server:&#xA;        server.bind((host, port))&#xA;        server.settimeout(60)  # 60秒超时&#xA;        try:&#xA;            while True:&#xA;                data, addr = server.recvfrom(1024)&#xA;                if not data:&#xA;                    break&#xA;                # 处理数据&#xA;                process_data(data, addr)&#xA;        except socket.timeout:&#xA;            print(&amp;#34;服务器超时&amp;#34;)&#xA;        except Exception as e:&#xA;            print(f&amp;#34;发生错误: {e}&amp;#34;)&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;63-安全建议&#34;&gt;6.3 安全建议&lt;/h3&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;验证数据来源&lt;/li&gt;&#xA;&lt;li&gt;限制数据包大小&lt;/li&gt;&#xA;&lt;li&gt;实现超时机制&lt;/li&gt;&#xA;&lt;li&gt;做好错误处理&lt;/li&gt;&#xA;&lt;li&gt;考虑加密传输&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+			<item>
+				<title>计算机存储单位与Python字符串操作详解</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%92%8C%E5%88%97%E8%A1%A8/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%92%8C%E5%88%97%E8%A1%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>阿里云安装mongodb</title>
+				<link>https://sunnnnner.github.io/posts/linux/%E9%98%BF%E9%87%8C%E4%BA%91%E5%AE%89%E8%A3%85mongdb3.6/</link>
+				<pubDate>Tue, 12 Jul 2022 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/linux/%E9%98%BF%E9%87%8C%E4%BA%91%E5%AE%89%E8%A3%85mongdb3.6/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python中Queue的线程安全</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/python%E4%B8%ADqueue%E7%9A%84%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8/</link>
+				<pubDate>Fri, 08 Jul 2022 09:39:21 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/python%E4%B8%ADqueue%E7%9A%84%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python线程安全</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/python%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8/</link>
+				<pubDate>Fri, 08 Jul 2022 09:32:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/python%E7%BA%BF%E7%A8%8B%E5%AE%89%E5%85%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python虚拟环境pipenv使用</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83/python%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83pipenv%E4%BD%BF%E7%94%A8/</link>
+				<pubDate>Thu, 07 Jul 2022 10:08:33 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83/python%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83pipenv%E4%BD%BF%E7%94%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>使用itertools处理python嵌套列表问题</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/python%E5%88%97%E8%A1%A8%E4%BD%BF%E7%94%A8itertools%E5%A4%84%E7%90%86/</link>
+				<pubDate>Fri, 13 May 2022 13:39:13 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/python%E5%88%97%E8%A1%A8%E4%BD%BF%E7%94%A8itertools%E5%A4%84%E7%90%86/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Pysocket</title>
+				<link>https://sunnnnner.github.io/posts/python/%E6%A8%A1%E5%9D%97/pysocket/</link>
+				<pubDate>Thu, 10 Mar 2022 15:46:40 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E6%A8%A1%E5%9D%97/pysocket/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Go导入外部包失效问题</title>
+				<link>https://sunnnnner.github.io/posts/go/%E5%9F%BA%E7%A1%80/go%E5%AF%BC%E5%85%A5%E5%A4%96%E9%83%A8%E5%8C%85%E5%A4%B1%E6%95%88%E9%97%AE%E9%A2%98/</link>
+				<pubDate>Thu, 26 Aug 2021 10:48:36 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/go/%E5%9F%BA%E7%A1%80/go%E5%AF%BC%E5%85%A5%E5%A4%96%E9%83%A8%E5%8C%85%E5%A4%B1%E6%95%88%E9%97%AE%E9%A2%98/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Django Admin Permissions控制</title>
+				<link>https://sunnnnner.github.io/posts/django/django-admin-permissions%E6%8E%A7%E5%88%B6/</link>
+				<pubDate>Tue, 24 Aug 2021 09:26:52 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/django-admin-permissions%E6%8E%A7%E5%88%B6/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Go词法单元</title>
+				<link>https://sunnnnner.github.io/posts/go/%E5%9F%BA%E7%A1%80/go%E8%AF%8D%E6%B3%95%E5%8D%95%E5%85%83/</link>
+				<pubDate>Tue, 17 Aug 2021 10:10:49 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/go/%E5%9F%BA%E7%A1%80/go%E8%AF%8D%E6%B3%95%E5%8D%95%E5%85%83/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Django Orm聚合分组知识</title>
+				<link>https://sunnnnner.github.io/posts/django/django-orm%E8%81%9A%E5%90%88%E5%88%86%E7%BB%84%E7%9F%A5%E8%AF%86/</link>
+				<pubDate>Thu, 12 Aug 2021 16:19:36 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/django-orm%E8%81%9A%E5%90%88%E5%88%86%E7%BB%84%E7%9F%A5%E8%AF%86/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ubuntu20.04 LTS编译python3.7</title>
+				<link>https://sunnnnner.github.io/posts/linux/ubuntu-install-python3.7/</link>
+				<pubDate>Fri, 06 Aug 2021 19:29:05 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/linux/ubuntu-install-python3.7/</guid>
+				<description>&lt;h1 id=&#34;ubuntu2004-lts编译-python371&#34;&gt;ubuntu20.04 LTS编译 &lt;a href=&#34;https://www.python.org/downloads/release/python-371/&#34;&gt;python3.7.1&lt;/a&gt;&lt;/h1&gt;</description>
+			</item>
+			<item>
+				<title>Git 使用指南</title>
+				<link>https://sunnnnner.github.io/posts/git/%E5%9F%BA%E7%A1%80/git%E5%9F%BA%E7%A1%80/</link>
+				<pubDate>Mon, 12 Jul 2021 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/git/%E5%9F%BA%E7%A1%80/git%E5%9F%BA%E7%A1%80/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>idle编辑器</title>
+				<link>https://sunnnnner.github.io/posts/idea/%E7%BC%96%E7%A0%81%E5%B7%A5%E5%85%B7%E5%92%8C%E6%9C%8D%E5%8A%A1%E5%99%A8/</link>
+				<pubDate>Mon, 12 Jul 2021 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/idea/%E7%BC%96%E7%A0%81%E5%B7%A5%E5%85%B7%E5%92%8C%E6%9C%8D%E5%8A%A1%E5%99%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Linux操作系统概述</title>
+				<link>https://sunnnnner.github.io/posts/linux/liunx%E5%9F%BA%E7%A1%80/</link>
+				<pubDate>Mon, 12 Jul 2021 14:37:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/linux/liunx%E5%9F%BA%E7%A1%80/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Go语言数据类型</title>
+				<link>https://sunnnnner.github.io/posts/go/%E5%9F%BA%E7%A1%80/go%E8%AF%AD%E8%A8%80%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B/</link>
+				<pubDate>Sun, 02 Feb 2020 15:52:00 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/go/%E5%9F%BA%E7%A1%80/go%E8%AF%AD%E8%A8%80%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Go学习</title>
+				<link>https://sunnnnner.github.io/posts/go/%E5%9F%BA%E7%A1%80/go%E5%AD%A6%E4%B9%A0/</link>
+				<pubDate>Sat, 01 Feb 2020 15:45:32 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/go/%E5%9F%BA%E7%A1%80/go%E5%AD%A6%E4%B9%A0/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Shell 判断文件中是否存在字符串</title>
+				<link>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-%E5%88%A4%E6%96%AD%E6%96%87%E4%BB%B6%E4%B8%AD%E6%98%AF%E5%90%A6%E5%AD%98%E5%9C%A8%E5%AD%97%E7%AC%A6%E4%B8%B2/</link>
+				<pubDate>Wed, 01 Jan 2020 15:45:01 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-%E5%88%A4%E6%96%AD%E6%96%87%E4%BB%B6%E4%B8%AD%E6%98%AF%E5%90%A6%E5%AD%98%E5%9C%A8%E5%AD%97%E7%AC%A6%E4%B8%B2/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python日期转换</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/python%E6%97%A5%E6%9C%9F%E8%BD%AC%E6%8D%A2/</link>
+				<pubDate>Tue, 10 Dec 2019 15:43:08 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/python%E6%97%A5%E6%9C%9F%E8%BD%AC%E6%8D%A2/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python Logging 完整指南</title>
+				<link>https://sunnnnner.github.io/posts/django/log-basicconfig%E5%87%BD%E6%95%B0/</link>
+				<pubDate>Thu, 05 Dec 2019 15:40:17 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/log-basicconfig%E5%87%BD%E6%95%B0/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Divmod函数</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/divmod%E5%87%BD%E6%95%B0/</link>
+				<pubDate>Sun, 01 Dec 2019 15:39:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/divmod%E5%87%BD%E6%95%B0/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>使用minikube创建集群</title>
+				<link>https://sunnnnner.github.io/posts/k8s/%E4%BD%BF%E7%94%A8minikube%E5%88%9B%E5%BB%BA%E9%9B%86%E7%BE%A4/</link>
+				<pubDate>Mon, 11 Nov 2019 15:38:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/k8s/%E4%BD%BF%E7%94%A8minikube%E5%88%9B%E5%BB%BA%E9%9B%86%E7%BE%A4/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Install Postgresql</title>
+				<link>https://sunnnnner.github.io/posts/postgresql/%E5%9F%BA%E7%A1%80/install-postgresql/</link>
+				<pubDate>Mon, 04 Nov 2019 15:37:26 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/postgresql/%E5%9F%BA%E7%A1%80/install-postgresql/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>GitHub Pages HTTPS 配置指南</title>
+				<link>https://sunnnnner.github.io/posts/git/%E8%BF%9B%E9%98%B6/github-page%E8%87%AA%E5%AE%9A%E4%B9%89%E5%9F%9F%E5%90%8D%E5%BC%80%E5%90%AFhttps/</link>
+				<pubDate>Sun, 03 Nov 2019 15:36:46 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/git/%E8%BF%9B%E9%98%B6/github-page%E8%87%AA%E5%AE%9A%E4%B9%89%E5%9F%9F%E5%90%8D%E5%BC%80%E5%90%AFhttps/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>K8s基础操作</title>
+				<link>https://sunnnnner.github.io/posts/k8s/k8s%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C/</link>
+				<pubDate>Sat, 02 Nov 2019 15:36:16 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/k8s/k8s%E5%9F%BA%E7%A1%80%E6%93%8D%E4%BD%9C/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Docker 用户权限配置指南</title>
+				<link>https://sunnnnner.github.io/posts/docker/docker%E6%B7%BB%E5%8A%A0root%E6%9D%83%E9%99%90%E7%9C%81%E5%8E%BBsudo/</link>
+				<pubDate>Fri, 01 Nov 2019 15:35:30 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/docker/docker%E6%B7%BB%E5%8A%A0root%E6%9D%83%E9%99%90%E7%9C%81%E5%8E%BBsudo/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python Collections Duque函数演示</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/python-collections-duque%E5%87%BD%E6%95%B0%E6%BC%94%E7%A4%BA/</link>
+				<pubDate>Tue, 15 Oct 2019 15:33:37 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/python-collections-duque%E5%87%BD%E6%95%B0%E6%BC%94%E7%A4%BA/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Getattr函数</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/getattr%E5%87%BD%E6%95%B0/</link>
+				<pubDate>Mon, 14 Oct 2019 15:31:31 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/getattr%E5%87%BD%E6%95%B0/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Hasattr函数</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/hasattr%E5%87%BD%E6%95%B0/</link>
+				<pubDate>Sun, 13 Oct 2019 15:30:12 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%86%85%E5%BB%BA%E5%87%BD%E6%95%B0/hasattr%E5%87%BD%E6%95%B0/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Git加速</title>
+				<link>https://sunnnnner.github.io/posts/git/%E8%BF%9B%E9%98%B6/git%E5%8A%A0%E9%80%9F/</link>
+				<pubDate>Sat, 12 Oct 2019 15:29:07 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/git/%E8%BF%9B%E9%98%B6/git%E5%8A%A0%E9%80%9F/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Django文件压缩</title>
+				<link>https://sunnnnner.github.io/posts/django/django%E6%96%87%E4%BB%B6%E5%8E%8B%E7%BC%A9/</link>
+				<pubDate>Fri, 11 Oct 2019 15:28:02 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/django%E6%96%87%E4%BB%B6%E5%8E%8B%E7%BC%A9/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Django静态文件的含义以及配置</title>
+				<link>https://sunnnnner.github.io/posts/django/%E9%9D%99%E6%80%81%E6%96%87%E4%BB%B6%E7%9A%84%E5%90%AB%E4%B9%89%E4%BB%A5%E5%8F%8A%E9%85%8D%E7%BD%AE/</link>
+				<pubDate>Thu, 10 Oct 2019 15:27:14 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/%E9%9D%99%E6%80%81%E6%96%87%E4%BB%B6%E7%9A%84%E5%90%AB%E4%B9%89%E4%BB%A5%E5%8F%8A%E9%85%8D%E7%BD%AE/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Os模块</title>
+				<link>https://sunnnnner.github.io/posts/linux/os%E6%A8%A1%E5%9D%97/</link>
+				<pubDate>Thu, 10 Oct 2019 14:20:46 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/linux/os%E6%A8%A1%E5%9D%97/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Docker &amp; Docker Compose 使用指南</title>
+				<link>https://sunnnnner.github.io/posts/docker/docker%E6%93%8D%E4%BD%9C/</link>
+				<pubDate>Tue, 08 Oct 2019 14:19:00 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/docker/docker%E6%93%8D%E4%BD%9C/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Django Minio开发过程</title>
+				<link>https://sunnnnner.github.io/posts/django/django-minio%E5%BC%80%E5%8F%91%E8%BF%87%E7%A8%8B/</link>
+				<pubDate>Sun, 06 Oct 2019 14:17:12 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/django-minio%E5%BC%80%E5%8F%91%E8%BF%87%E7%A8%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python实现AES加密</title>
+				<link>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/python%E5%AE%9E%E7%8E%B0aes%E5%8A%A0%E5%AF%86/</link>
+				<pubDate>Sat, 05 Oct 2019 14:14:41 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/python%E5%AE%9E%E7%8E%B0aes%E5%8A%A0%E5%AF%86/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>MySQL数据导出指南</title>
+				<link>https://sunnnnner.github.io/posts/mysql/mysql%E6%9F%A5%E8%AF%A2%E7%BB%93%E6%9E%9C%E8%BE%93%E5%87%BA%E5%88%B0%E6%96%87%E4%BB%B6/</link>
+				<pubDate>Thu, 03 Oct 2019 14:13:04 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/mysql/mysql%E6%9F%A5%E8%AF%A2%E7%BB%93%E6%9E%9C%E8%BE%93%E5%87%BA%E5%88%B0%E6%96%87%E4%BB%B6/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>JWT</title>
+				<link>https://sunnnnner.github.io/posts/jwt/jwt/</link>
+				<pubDate>Wed, 02 Oct 2019 14:08:17 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/jwt/jwt/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>TOKEN验证详解</title>
+				<link>https://sunnnnner.github.io/posts/jwt/token%E9%AA%8C%E8%AF%81%E8%AF%A6%E8%A7%A3/</link>
+				<pubDate>Tue, 01 Oct 2019 14:03:37 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/jwt/token%E9%AA%8C%E8%AF%81%E8%AF%A6%E8%A7%A3/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>RESTful_API设计指南</title>
+				<link>https://sunnnnner.github.io/posts/restful/restful_api%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97/</link>
+				<pubDate>Thu, 12 Sep 2019 11:43:08 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/restful/restful_api%E8%AE%BE%E8%AE%A1%E6%8C%87%E5%8D%97/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;网络应用程序，分为前端和后端两个部分， 当前的发展趋势， 就是前段设备层出不穷&#xA;因此，必须有一种统一的机制，方便不同的前端设备与后端进行通信， 这导致API架构的流行， &amp;gt; 甚至出现APIfirst的设计思想。&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+			</item>
+			<item>
+				<title>动态网页爬取</title>
+				<link>https://sunnnnner.github.io/posts/python/%E7%88%AC%E8%99%AB/%E5%8A%A8%E6%80%81%E7%BD%91%E9%A1%B5%E7%88%AC%E5%8F%96/</link>
+				<pubDate>Wed, 11 Sep 2019 11:42:10 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E7%88%AC%E8%99%AB/%E5%8A%A8%E6%80%81%E7%BD%91%E9%A1%B5%E7%88%AC%E5%8F%96/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Sql修改字段长度</title>
+				<link>https://sunnnnner.github.io/posts/%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BC%98%E5%8C%96/sql%E4%BF%AE%E6%94%B9%E5%AD%97%E6%AE%B5%E9%95%BF%E5%BA%A6/</link>
+				<pubDate>Tue, 10 Sep 2019 11:41:14 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BC%98%E5%8C%96/sql%E4%BF%AE%E6%94%B9%E5%AD%97%E6%AE%B5%E9%95%BF%E5%BA%A6/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>什么是跨域及解决办法</title>
+				<link>https://sunnnnner.github.io/posts/django/%E4%BB%80%E4%B9%88%E6%98%AF%E8%B7%A8%E5%9F%9F%E5%8F%8A%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95/</link>
+				<pubDate>Mon, 09 Sep 2019 11:39:55 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/%E4%BB%80%E4%B9%88%E6%98%AF%E8%B7%A8%E5%9F%9F%E5%8F%8A%E8%A7%A3%E5%86%B3%E5%8A%9E%E6%B3%95/</guid>
+				<description>&lt;h2 id=&#34;1-跨域基础概念&#34;&gt;1. 跨域基础概念&lt;/h2&gt;&#xA;&lt;h3 id=&#34;11-什么是跨域&#34;&gt;1.1 什么是跨域&lt;/h3&gt;&#xA;&lt;p&gt;浏览器出于安全考虑，对不同源的请求进行限制，这就是同源策略。&lt;/p&gt;&#xA;&lt;h3 id=&#34;12-同源策略要求&#34;&gt;1.2 同源策略要求&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;协议相同（http/https）&lt;/li&gt;&#xA;&lt;li&gt;域名相同&lt;/li&gt;&#xA;&lt;li&gt;端口相同&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;2-jsonp跨域方案&#34;&gt;2. JSONP跨域方案&lt;/h2&gt;&#xA;&lt;h3 id=&#34;21-基本原理&#34;&gt;2.1 基本原理&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;JSONP利用&lt;code&gt;&amp;lt;script&amp;gt;&lt;/code&gt;标签不受同源策略限制的特性&lt;/li&gt;&#xA;&lt;li&gt;通过函数调用的方式包装JSON数据&lt;/li&gt;&#xA;&lt;li&gt;需要服务端配合返回特定格式的数据&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;22-实现示例&#34;&gt;2.2 实现示例&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;// 客户端实现&#xA;function jsonp(url, callback) {&#xA;    const script = document.createElement(&amp;#39;script&amp;#39;);&#xA;    script.src = `${url}?callback=${callback}`;&#xA;    document.body.appendChild(script);&#xA;    &#xA;    // 请求完成后删除script标签&#xA;    script.onload = function() {&#xA;        document.body.removeChild(script);&#xA;    };&#xA;}&#xA;&#xA;// 服务端实现（Python示例）&#xA;def jsonp_view(request):&#xA;    callback = request.GET.get(&amp;#39;callback&amp;#39;)&#xA;    data = {&amp;#39;name&amp;#39;: &amp;#39;test&amp;#39;, &amp;#39;value&amp;#39;: 123}&#xA;    return HttpResponse(f&amp;#39;{callback}({json.dumps(data)})&amp;#39;)&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;23-jsonp限制&#34;&gt;2.3 JSONP限制&lt;/h3&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;只支持GET请求&lt;/li&gt;&#xA;&lt;li&gt;需要服务器配合&lt;/li&gt;&#xA;&lt;li&gt;错误处理能力有限&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;h2 id=&#34;3-cors跨域方案&#34;&gt;3. CORS跨域方案&lt;/h2&gt;&#xA;&lt;h3 id=&#34;31-基本概念&#34;&gt;3.1 基本概念&lt;/h3&gt;&#xA;&lt;p&gt;CORS（Cross-Origin Resource Sharing）是W3C标准的跨域解决方案。&lt;/p&gt;&#xA;&lt;h3 id=&#34;32-请求类型&#34;&gt;3.2 请求类型&lt;/h3&gt;&#xA;&lt;h4 id=&#34;简单请求&#34;&gt;简单请求&lt;/h4&gt;&#xA;&lt;p&gt;满足以下条件的请求：&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Django_rest_framework</title>
+				<link>https://sunnnnner.github.io/posts/django/drf/django_rest_framework/</link>
+				<pubDate>Sun, 08 Sep 2019 11:37:47 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/drf/django_rest_framework/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>什么是RPC</title>
+				<link>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/%E4%BB%80%E4%B9%88%E6%98%AFrpc/</link>
+				<pubDate>Sat, 07 Sep 2019 11:36:55 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/%E4%BB%80%E4%B9%88%E6%98%AFrpc/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>RESTful API 设计指南</title>
+				<link>https://sunnnnner.github.io/posts/restful/restful%E8%A7%84%E8%8C%83/</link>
+				<pubDate>Fri, 06 Sep 2019 11:36:12 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/restful/restful%E8%A7%84%E8%8C%83/</guid>
+				<description>&lt;h2 id=&#34;1-什么是restful&#34;&gt;1. 什么是RESTful&lt;/h2&gt;&#xA;&lt;p&gt;RESTful是一种软件架构风格，主要用于规范客户端与服务端的交互。它不是标准，而是一套设计原则和约束条件，帮助我们创建更优雅的API接口。&lt;/p&gt;&#xA;&lt;h2 id=&#34;2-核心原则&#34;&gt;2. 核心原则&lt;/h2&gt;&#xA;&lt;h3 id=&#34;21-面向资源&#34;&gt;2.1 面向资源&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;使用名词表示资源&lt;/li&gt;&#xA;&lt;li&gt;URL中避免使用动词&lt;/li&gt;&#xA;&lt;li&gt;资源应该是名词的复数形式&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;# 好的例子&#xA;GET /api/v1/users          # 获取用户列表&#xA;GET /api/v1/users/123      # 获取特定用户&#xA;POST /api/v1/users         # 创建用户&#xA;&#xA;# 不好的例子&#xA;GET /api/v1/getUsers&#xA;POST /api/v1/createUser&#xA;PUT /api/v1/updateUser&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;22-http方法&#34;&gt;2.2 HTTP方法&lt;/h3&gt;&#xA;&lt;table&gt;&#xA;&#x9;&lt;thead&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;方法&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;用途&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;特点&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/thead&gt;&#xA;&#x9;&lt;tbody&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;GET&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;获取资源&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;安全且幂等&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;POST&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;创建资源&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;非幂等&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;PUT&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;更新资源（完整）&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;幂等&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;DELETE&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;删除资源&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;幂等&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;PATCH&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;更新资源（部分）&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;幂等&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h2 id=&#34;3-设计规范&#34;&gt;3. 设计规范&lt;/h2&gt;&#xA;&lt;h3 id=&#34;31-url设计&#34;&gt;3.1 URL设计&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;# 版本号&#xA;/api/v1/resources&#xA;&#xA;# 资源层级&#xA;/api/v1/users/{user_id}/orders/{order_id}&#xA;&#xA;# 过滤、排序、分页&#xA;/api/v1/users?page=2&amp;amp;size=10&#xA;/api/v1/products?sort=price_desc&#xA;/api/v1/orders?status=pending&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;32-安全性&#34;&gt;3.2 安全性&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;使用HTTPS协议&lt;/li&gt;&#xA;&lt;li&gt;实现身份认证&lt;/li&gt;&#xA;&lt;li&gt;使用OAuth2等授权机制&lt;/li&gt;&#xA;&lt;li&gt;实施速率限制&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;33-状态码使用&#34;&gt;3.3 状态码使用&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;# 常用状态码&#xA;200 OK              # 请求成功&#xA;201 Created         # 创建成功&#xA;204 No Content      # 删除成功&#xA;400 Bad Request     # 请求错误&#xA;401 Unauthorized    # 未授权&#xA;403 Forbidden       # 禁止访问&#xA;404 Not Found       # 资源不存在&#xA;500 Server Error    # 服务器错误&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;34-响应格式&#34;&gt;3.4 响应格式&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;# 成功响应&#xA;{&#xA;    &amp;#34;status&amp;#34;: &amp;#34;success&amp;#34;,&#xA;    &amp;#34;data&amp;#34;: {&#xA;        &amp;#34;id&amp;#34;: 1,&#xA;        &amp;#34;name&amp;#34;: &amp;#34;John Doe&amp;#34;,&#xA;        &amp;#34;email&amp;#34;: &amp;#34;john@example.com&amp;#34;&#xA;    },&#xA;    &amp;#34;links&amp;#34;: {&#xA;        &amp;#34;self&amp;#34;: &amp;#34;/api/v1/users/1&amp;#34;,&#xA;        &amp;#34;orders&amp;#34;: &amp;#34;/api/v1/users/1/orders&amp;#34;&#xA;    }&#xA;}&#xA;&#xA;# 错误响应&#xA;{&#xA;    &amp;#34;status&amp;#34;: &amp;#34;error&amp;#34;,&#xA;    &amp;#34;code&amp;#34;: &amp;#34;USER_NOT_FOUND&amp;#34;,&#xA;    &amp;#34;message&amp;#34;: &amp;#34;User with id 1 not found&amp;#34;,&#xA;    &amp;#34;documentation_url&amp;#34;: &amp;#34;/api/docs#errors&amp;#34;&#xA;}&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;4-最佳实践&#34;&gt;4. 最佳实践&lt;/h2&gt;&#xA;&lt;h3 id=&#34;41-版本控制&#34;&gt;4.1 版本控制&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;# URL中的版本号&#xA;/api/v1/users&#xA;&#xA;# Header中的版本号&#xA;Accept: application/vnd.company.api+json;version=1&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;42-hateoas&#34;&gt;4.2 HATEOAS&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;{&#xA;    &amp;#34;data&amp;#34;: {&#xA;        &amp;#34;id&amp;#34;: 123,&#xA;        &amp;#34;status&amp;#34;: &amp;#34;pending&amp;#34;&#xA;    },&#xA;    &amp;#34;_links&amp;#34;: {&#xA;        &amp;#34;self&amp;#34;: &amp;#34;/api/v1/orders/123&amp;#34;,&#xA;        &amp;#34;cancel&amp;#34;: &amp;#34;/api/v1/orders/123/cancel&amp;#34;,&#xA;        &amp;#34;payment&amp;#34;: &amp;#34;/api/v1/orders/123/payment&amp;#34;&#xA;    }&#xA;}&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&#34;43-查询参数规范&#34;&gt;4.3 查询参数规范&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;# 分页&#xA;/api/v1/users?page=2&amp;amp;per_page=100&#xA;&#xA;# 过滤&#xA;/api/v1/users?status=active&amp;amp;role=admin&#xA;&#xA;# 排序&#xA;/api/v1/users?sort=created_at:desc&#xA;&#xA;# 字段选择&#xA;/api/v1/users?fields=id,name,email&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;5-文档和测试&#34;&gt;5. 文档和测试&lt;/h2&gt;&#xA;&lt;h3 id=&#34;51-api文档&#34;&gt;5.1 API文档&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;使用OpenAPI/Swagger&lt;/li&gt;&#xA;&lt;li&gt;提供详细的参数说明&lt;/li&gt;&#xA;&lt;li&gt;包含请求和响应示例&lt;/li&gt;&#xA;&lt;li&gt;说明错误处理机制&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;52-测试建议&#34;&gt;5.2 测试建议&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;编写完整的单元测试&lt;/li&gt;&#xA;&lt;li&gt;进行集成测试&lt;/li&gt;&#xA;&lt;li&gt;性能测试&lt;/li&gt;&#xA;&lt;li&gt;安全性测试&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;6-注意事项&#34;&gt;6. 注意事项&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;保持API的简单性和一致性&lt;/li&gt;&#xA;&lt;li&gt;正确处理错误情况&lt;/li&gt;&#xA;&lt;li&gt;实现适当的缓存机制&lt;/li&gt;&#xA;&lt;li&gt;考虑向后兼容性&lt;/li&gt;&#xA;&lt;li&gt;提供充分的文档说明&lt;/li&gt;&#xA;&lt;li&gt;实现合适的监控机制&lt;/li&gt;&#xA;&lt;/ol&gt;</description>
+			</item>
+			<item>
+				<title>Django中的FBV和CBV</title>
+				<link>https://sunnnnner.github.io/posts/django/django%E4%B8%AD%E7%9A%84fbv%E5%92%8Ccbv/</link>
+				<pubDate>Thu, 05 Sep 2019 11:34:25 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/django%E4%B8%AD%E7%9A%84fbv%E5%92%8Ccbv/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Rclone挂载googleDrive</title>
+				<link>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/rclone%E6%8C%82%E8%BD%BDgoogledrive/</link>
+				<pubDate>Wed, 04 Sep 2019 11:30:51 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/rclone%E6%8C%82%E8%BD%BDgoogledrive/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python字符串操作</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/python%E5%AD%97%E7%AC%A6%E4%B8%B2%E6%93%8D%E4%BD%9C/</link>
+				<pubDate>Tue, 03 Sep 2019 11:25:09 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/python%E5%AD%97%E7%AC%A6%E4%B8%B2%E6%93%8D%E4%BD%9C/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>修改macos自带Python版本（尽量不要修改）</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83/%E4%BF%AE%E6%94%B9macos%E8%87%AA%E5%B8%A6python%E7%89%88%E6%9C%AC%E5%B0%BD%E9%87%8F%E4%B8%8D%E8%A6%81%E4%BF%AE%E6%94%B9/</link>
+				<pubDate>Mon, 02 Sep 2019 11:24:14 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83/%E4%BF%AE%E6%94%B9macos%E8%87%AA%E5%B8%A6python%E7%89%88%E6%9C%AC%E5%B0%BD%E9%87%8F%E4%B8%8D%E8%A6%81%E4%BF%AE%E6%94%B9/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python版本控制以及虚拟环境的安装</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83/python%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6%E4%BB%A5%E5%8F%8A%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E7%9A%84%E5%AE%89%E8%A3%85/</link>
+				<pubDate>Sun, 01 Sep 2019 11:22:47 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83/python%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6%E4%BB%A5%E5%8F%8A%E8%99%9A%E6%8B%9F%E7%8E%AF%E5%A2%83%E7%9A%84%E5%AE%89%E8%A3%85/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Shell 文件测试操作</title>
+				<link>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-%E6%96%87%E4%BB%B6%E6%B5%8B%E8%AF%95%E6%93%8D%E4%BD%9C/</link>
+				<pubDate>Tue, 20 Aug 2019 11:22:13 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-%E6%96%87%E4%BB%B6%E6%B5%8B%E8%AF%95%E6%93%8D%E4%BD%9C/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Shell if Then语句</title>
+				<link>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-if-then%E8%AF%AD%E5%8F%A5/</link>
+				<pubDate>Mon, 19 Aug 2019 11:21:38 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-if-then%E8%AF%AD%E5%8F%A5/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Shell 如何传参</title>
+				<link>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-%E5%A6%82%E4%BD%95%E4%BC%A0%E5%8F%82/</link>
+				<pubDate>Sun, 18 Aug 2019 11:21:09 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-%E5%A6%82%E4%BD%95%E4%BC%A0%E5%8F%82/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Shell 获取用户输入</title>
+				<link>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-%E8%8E%B7%E5%8F%96%E7%94%A8%E6%88%B7%E8%BE%93%E5%85%A5/</link>
+				<pubDate>Sat, 17 Aug 2019 11:20:41 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-%E8%8E%B7%E5%8F%96%E7%94%A8%E6%88%B7%E8%BE%93%E5%85%A5/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Shell 2</title>
+				<link>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-2/</link>
+				<pubDate>Fri, 16 Aug 2019 11:19:55 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-2/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Shell 1</title>
+				<link>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-1/</link>
+				<pubDate>Thu, 15 Aug 2019 11:18:47 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/shell/%E5%9F%BA%E7%A1%80/shell-1/</guid>
+				<description>&lt;p&gt;什么是shell&lt;/p&gt;&#xA;&lt;pre&gt;&lt;code&gt;最早期运行在unix上的shell是Bourne shell（sh），其实shell我们都知道是一个内核，里面集成了很多命令，shell负责和底层硬件打交道。前面我们介绍的这些命令，可以说是shell命令。shell程序的入口一般是在终端输入一些相关命令，然后不需要编译，直接去解释和运行命令的结果，给出相关反馈到终端上面。所以，一句话来理解，shell是一个很多命令的集合，一个内核&#xA;&lt;/code&gt;&lt;/pre&gt;</description>
+			</item>
+			<item>
+				<title>框架</title>
+				<link>https://sunnnnner.github.io/posts/other/%E6%A1%86%E6%9E%B6/</link>
+				<pubDate>Fri, 01 Mar 2019 11:16:46 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/other/%E6%A1%86%E6%9E%B6/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>数据库优化</title>
+				<link>https://sunnnnner.github.io/posts/%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BC%98%E5%8C%96/%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BC%98%E5%8C%96/</link>
+				<pubDate>Tue, 05 Feb 2019 11:15:10 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BC%98%E5%8C%96/%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BC%98%E5%8C%96/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>数据库如何优化</title>
+				<link>https://sunnnnner.github.io/posts/%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BC%98%E5%8C%96/%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A6%82%E4%BD%95%E4%BC%98%E5%8C%96/</link>
+				<pubDate>Mon, 04 Feb 2019 10:52:21 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BC%98%E5%8C%96/%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A6%82%E4%BD%95%E4%BC%98%E5%8C%96/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Session&#43;cookie和使用token有什么区别</title>
+				<link>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/session&#43;cookie%E5%92%8C%E4%BD%BF%E7%94%A8tocken%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB/</link>
+				<pubDate>Sun, 03 Feb 2019 10:51:26 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/session&#43;cookie%E5%92%8C%E4%BD%BF%E7%94%A8tocken%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB/</guid>
+				<description>&lt;h2 id=&#34;1-基本概念对比&#34;&gt;1. 基本概念对比&lt;/h2&gt;&#xA;&lt;h3 id=&#34;11-存储位置&#34;&gt;1.1 存储位置&lt;/h3&gt;&#xA;&lt;table&gt;&#xA;&#x9;&lt;thead&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;机制&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;存储位置&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;安全性&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;th&gt;性能影响&lt;/th&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/thead&gt;&#xA;&#x9;&lt;tbody&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;Cookie&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;客户端浏览器&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;低&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;低&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;Session&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;服务器&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;高&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;高&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&#x9;&#x9;&lt;tr&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;Token&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;客户端&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;高&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&#x9;&#x9;&lt;td&gt;低&lt;/td&gt;&#xA;&#x9;&#x9;&#x9;&lt;/tr&gt;&#xA;&#x9;&lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;h3 id=&#34;12-工作原理&#34;&gt;1.2 工作原理&lt;/h3&gt;&#xA;&lt;pre tabindex=&#34;0&#34;&gt;&lt;code&gt;&#xA;&#xA;# Cookie工作流程&#xA;1. 服务器发送Cookie&#xA;Set-Cookie: user=john; expires=Sat, 31 Dec 2023 23:59:59 GMT&#xA;&#xA;2. 浏览器存储Cookie&#xA;&#xA;3. 后续请求自动携带Cookie&#xA;Cookie: user=john&#xA;&#xA;# Session工作流程&#xA;1. 用户登录&#xA;2. 服务器创建Session并生成SessionID&#xA;3. 将SessionID通过Cookie发送给客户端&#xA;4. 客户端请求时携带SessionID&#xA;5. 服务器验证SessionID并返回数据&#xA;&#xA;# Token工作流程&#xA;1. 用户登录后服务器生成Token&#xA;2. 客户端存储Token&#xA;3. 请求时在Header中携带Token&#xA;Authorization: Bearer &amp;lt;token&amp;gt;&#xA;&lt;/code&gt;&lt;/pre&gt;&lt;h2 id=&#34;2-特点比较&#34;&gt;2. 特点比较&lt;/h2&gt;&#xA;&lt;h3 id=&#34;21-cookie&#34;&gt;2.1 Cookie&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;优点：&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;减轻服务器负担&lt;/li&gt;&#xA;&lt;li&gt;实现简单&lt;/li&gt;&#xA;&lt;li&gt;支持浏览器原生&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;缺点：&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>进程、线程与协程的深入理解</title>
+				<link>https://sunnnnner.github.io/posts/linux/%E7%BA%BF%E7%A8%8B%E8%BF%9B%E7%A8%8B%E5%8D%8F%E7%A8%8B/</link>
+				<pubDate>Sat, 02 Feb 2019 10:46:49 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/linux/%E7%BA%BF%E7%A8%8B%E8%BF%9B%E7%A8%8B%E5%8D%8F%E7%A8%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>广度优先遍历二叉树</title>
+				<link>https://sunnnnner.github.io/posts/%E7%AE%97%E6%B3%95/%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E9%81%8D%E5%8E%86%E4%BA%8C%E5%8F%89%E6%A0%91/</link>
+				<pubDate>Fri, 01 Feb 2019 10:44:14 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E7%AE%97%E6%B3%95/%E5%B9%BF%E5%BA%A6%E4%BC%98%E5%85%88%E9%81%8D%E5%8E%86%E4%BA%8C%E5%8F%89%E6%A0%91/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>深度优先遍历二叉树</title>
+				<link>https://sunnnnner.github.io/posts/%E7%AE%97%E6%B3%95/%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E9%81%8D%E5%8E%86%E4%BA%8C%E5%8F%89%E6%A0%91/</link>
+				<pubDate>Tue, 01 Jan 2019 10:41:11 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E7%AE%97%E6%B3%95/%E6%B7%B1%E5%BA%A6%E4%BC%98%E5%85%88%E9%81%8D%E5%8E%86%E4%BA%8C%E5%8F%89%E6%A0%91/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python字典按值排序</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/python%E5%AD%97%E5%85%B8%E6%8C%89%E5%80%BC%E6%8E%92%E5%BA%8F/</link>
+				<pubDate>Sun, 02 Dec 2018 10:39:55 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/python%E5%AD%97%E5%85%B8%E6%8C%89%E5%80%BC%E6%8E%92%E5%BA%8F/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python上楼梯问题</title>
+				<link>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/python%E4%B8%8A%E6%A5%BC%E6%A2%AF%E9%97%AE%E9%A2%98/</link>
+				<pubDate>Sat, 01 Dec 2018 10:39:04 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/python%E4%B8%8A%E6%A5%BC%E6%A2%AF%E9%97%AE%E9%A2%98/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python快速排序</title>
+				<link>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/python%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F/</link>
+				<pubDate>Thu, 01 Nov 2018 10:38:06 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/python%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python链表</title>
+				<link>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/python%E9%93%BE%E8%A1%A8/</link>
+				<pubDate>Tue, 02 Oct 2018 10:37:28 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/python%E9%93%BE%E8%A1%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python二分查找</title>
+				<link>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/python%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/</link>
+				<pubDate>Mon, 01 Oct 2018 10:36:53 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/python%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python冒泡算法</title>
+				<link>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/python%E5%86%92%E6%B3%A1%E7%AE%97%E6%B3%95/</link>
+				<pubDate>Sat, 08 Sep 2018 10:36:08 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/python%E5%86%92%E6%B3%A1%E7%AE%97%E6%B3%95/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python装饰器</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/python%E8%A3%85%E9%A5%B0%E5%99%A8/</link>
+				<pubDate>Fri, 07 Sep 2018 10:35:21 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/python%E8%A3%85%E9%A5%B0%E5%99%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>设计模式与MVC架构详解&#34;</title>
+				<link>https://sunnnnner.github.io/posts/python/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/python%E5%B7%A5%E5%8E%82%E6%A8%A1%E5%BC%8F/</link>
+				<pubDate>Thu, 06 Sep 2018 10:34:03 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/python%E5%B7%A5%E5%8E%82%E6%A8%A1%E5%BC%8F/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python单例</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/python%E5%8D%95%E4%BE%8B/</link>
+				<pubDate>Wed, 05 Sep 2018 10:32:39 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/python%E5%8D%95%E4%BE%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python多态</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/python%E5%A4%9A%E6%80%81/</link>
+				<pubDate>Tue, 04 Sep 2018 10:32:01 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/python%E5%A4%9A%E6%80%81/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Django定义USER四中方式</title>
+				<link>https://sunnnnner.github.io/posts/django/django%E5%AE%9A%E4%B9%89user%E5%9B%9B%E4%B8%AD%E6%96%B9%E5%BC%8F/</link>
+				<pubDate>Mon, 03 Sep 2018 10:30:05 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/django%E5%AE%9A%E4%B9%89user%E5%9B%9B%E4%B8%AD%E6%96%B9%E5%BC%8F/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Celery任务队列</title>
+				<link>https://sunnnnner.github.io/posts/celery/celery%E4%BB%BB%E5%8A%A1%E9%98%9F%E5%88%97/</link>
+				<pubDate>Sun, 02 Sep 2018 10:29:21 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/celery/celery%E4%BB%BB%E5%8A%A1%E9%98%9F%E5%88%97/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>缺少的知识</title>
+				<link>https://sunnnnner.github.io/posts/other/%E7%BC%BA%E5%B0%91%E7%9A%84%E7%9F%A5%E8%AF%86/</link>
+				<pubDate>Sat, 01 Sep 2018 10:28:49 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/other/%E7%BC%BA%E5%B0%91%E7%9A%84%E7%9F%A5%E8%AF%86/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>支付宝生成密匙步骤</title>
+				<link>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/%E6%94%AF%E4%BB%98%E5%AE%9D%E7%94%9F%E6%88%90%E5%AF%86%E5%8C%99%E6%AD%A5%E9%AA%A4/</link>
+				<pubDate>Tue, 05 Jun 2018 10:26:17 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E7%AE%97%E6%B3%95/%E6%94%AF%E4%BB%98%E5%AE%9D%E7%94%9F%E6%88%90%E5%AF%86%E5%8C%99%E6%AD%A5%E9%AA%A4/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>修改hexo默认端口启动</title>
+				<link>https://sunnnnner.github.io/posts/linux/hexo/%E4%BF%AE%E6%94%B9hexo%E9%BB%98%E8%AE%A4%E7%AB%AF%E5%8F%A3%E5%90%AF%E5%8A%A8/</link>
+				<pubDate>Mon, 04 Jun 2018 10:25:30 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/linux/hexo/%E4%BF%AE%E6%94%B9hexo%E9%BB%98%E8%AE%A4%E7%AB%AF%E5%8F%A3%E5%90%AF%E5%8A%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python基础</title>
+				<link>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/python%E5%9F%BA%E7%A1%80/</link>
+				<pubDate>Sun, 03 Jun 2018 10:22:36 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/python/%E5%9F%BA%E7%A1%80/python%E5%9F%BA%E7%A1%80/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Ajax语法</title>
+				<link>https://sunnnnner.github.io/posts/other/ajax%E8%AF%AD%E6%B3%95/</link>
+				<pubDate>Sat, 02 Jun 2018 10:21:32 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/other/ajax%E8%AF%AD%E6%B3%95/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Django Redis配置</title>
+				<link>https://sunnnnner.github.io/posts/django/django-redis%E9%85%8D%E7%BD%AE/</link>
+				<pubDate>Fri, 01 Jun 2018 10:20:47 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/django-redis%E9%85%8D%E7%BD%AE/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Django用户模块</title>
+				<link>https://sunnnnner.github.io/posts/django/django%E7%94%A8%E6%88%B7%E6%A8%A1%E5%9D%97/</link>
+				<pubDate>Fri, 01 Jun 2018 10:15:16 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/django%E7%94%A8%E6%88%B7%E6%A8%A1%E5%9D%97/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Redis配置</title>
+				<link>https://sunnnnner.github.io/posts/redis/redis%E9%85%8D%E7%BD%AE/</link>
+				<pubDate>Thu, 31 May 2018 18:53:17 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/redis/redis%E9%85%8D%E7%BD%AE/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>怎么加快页面的访问速度</title>
+				<link>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/%E6%80%8E%E4%B9%88%E5%8A%A0%E5%BF%AB%E9%A1%B5%E9%9D%A2%E7%9A%84%E8%AE%BF%E9%97%AE%E9%80%9F%E5%BA%A6/</link>
+				<pubDate>Thu, 31 May 2018 18:47:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/%E7%BD%91%E7%BB%9C/%E6%80%8E%E4%B9%88%E5%8A%A0%E5%BF%AB%E9%A1%B5%E9%9D%A2%E7%9A%84%E8%AE%BF%E9%97%AE%E9%80%9F%E5%BA%A6/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>页面开发</title>
+				<link>https://sunnnnner.github.io/posts/django/blog-%E5%95%86%E5%93%81%E9%A1%B5%E9%9D%A2%E6%98%BE%E7%A4%BA%E5%BC%80%E5%8F%91/</link>
+				<pubDate>Thu, 31 May 2018 18:47:29 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/posts/django/blog-%E5%95%86%E5%93%81%E9%A1%B5%E9%9D%A2%E6%98%BE%E7%A4%BA%E5%BC%80%E5%8F%91/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>

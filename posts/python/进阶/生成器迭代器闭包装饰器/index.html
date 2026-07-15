@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="学无止境,hugo,python,go,java,linux,mysql,redis,nginx,git,github,linux,mysql,redis,nginx,git,github,微服务,个人博客"
+  />
+  
+    
+      <title>Python高级特性：生成器、迭代器、闭包与装饰器 | 学无止境</title>
+    
+  
+  <link rel="stylesheet" href="/css/reset.css"/>
+  <link rel="stylesheet" href="/css/font.css"/>
+  <link rel="stylesheet" href="/css/smigle.css"/>
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+</head>
+
+  <body>
+    <div id="root">
+      <header>
+  <div id="brand">
+    <a class="icon-link" href="https://sunnnnner.github.io/">
+      <img
+        class="icon"
+        src="/images/brandIcon.svg"
+      />
+    </a>
+    <div class="text">
+      <a href="https://sunnnnner.github.io/"><h1>学无止境</h1></a>
+      <h3>少年辛苦终身事,莫向光阴惰寸功。——唐·杜荀鹤《题弟侄书堂》</h3>
+    </div>
+  </div>
+  <nav>
+    
+      
+        
+        <a href="/posts/"><b>主页</b></a>
+      
+         | 
+        <a href="/categories/"><b>类别</b></a>
+      
+         | 
+        <a href="/tags/"><b>标签</b></a>
+      
+    
+  </nav>
+  <hr />
+</header>
+
+      <div id="content">
+        
+  <main>
+    <article>
+      <h1 class="title">Python高级特性：生成器、迭代器、闭包与装饰器</h1>
+      
+      <div class="post-meta">
+  <strong>
+    <span>Posted on</span>
+    <time>12.07.2022</time>
+    <span>in</span>
+    
+      <a href="/categories/python">python</a>
+  </strong>
+  <span> • 447 words</span>
+  <span> • 3 minute read</span>
+  
+  
+</div>
+
+      <div class="content"><h2 id="1-生成器generator">1. 生成器（Generator）</h2>
+<h3 id="11-生成器概念">1.1 生成器概念</h3>
+<p>生成器是Python中一种特殊的迭代器，它可以让我们以一种更优雅的方式构造迭代器。生成器不会一次性生成所有数据，而是在需要时才生成数据，这样可以节省内存空间。</p>
+<h3 id="12-创建生成器的方法">1.2 创建生成器的方法</h3>
+<h4 id="121-使用生成器表达式">1.2.1 使用生成器表达式</h4>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#75715e"># 列表推导式</span>
+</span></span><span style="display:flex;"><span>numbers <span style="color:#f92672">=</span> [x <span style="color:#f92672">*</span> x <span style="color:#66d9ef">for</span> x <span style="color:#f92672">in</span> range(<span style="color:#ae81ff">10</span>)]  <span style="color:#75715e"># 创建列表</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 生成器表达式</span>
+</span></span><span style="display:flex;"><span>generator <span style="color:#f92672">=</span> (x <span style="color:#f92672">*</span> x <span style="color:#66d9ef">for</span> x <span style="color:#f92672">in</span> range(<span style="color:#ae81ff">10</span>))  <span style="color:#75715e"># 创建生成器</span>
+</span></span></code></pre></div><h4 id="122-使用yield关键字">1.2.2 使用yield关键字</h4>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">fibonacci</span>(num):
+</span></span><span style="display:flex;"><span>    <span style="color:#e6db74">&#34;&#34;&#34;生成斐波那契数列的生成器&#34;&#34;&#34;</span>
+</span></span><span style="display:flex;"><span>    a, b <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>, <span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> _ <span style="color:#f92672">in</span> range(num):
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">yield</span> b
+</span></span><span style="display:flex;"><span>        a, b <span style="color:#f92672">=</span> b, a <span style="color:#f92672">+</span> b
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 使用生成器</span>
+</span></span><span style="display:flex;"><span>fib <span style="color:#f92672">=</span> fibonacci(<span style="color:#ae81ff">10</span>)
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">for</span> num <span style="color:#f92672">in</span> fib:
+</span></span><span style="display:flex;"><span>    print(num)
+</span></span></code></pre></div><h3 id="13-生成器的特性与方法">1.3 生成器的特性与方法</h3>
+<h4 id="131-next方法">1.3.1 next()方法</h4>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>generator <span style="color:#f92672">=</span> (x <span style="color:#66d9ef">for</span> x <span style="color:#f92672">in</span> range(<span style="color:#ae81ff">3</span>))
+</span></span><span style="display:flex;"><span>print(next(generator))  <span style="color:#75715e"># 0</span>
+</span></span><span style="display:flex;"><span>print(next(generator))  <span style="color:#75715e"># 1</span>
+</span></span><span style="display:flex;"><span>print(next(generator))  <span style="color:#75715e"># 2</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># print(next(generator))  # StopIteration</span>
+</span></span></code></pre></div><h4 id="132-send方法">1.3.2 send()方法</h4>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">counter</span>():
+</span></span><span style="display:flex;"><span>    i <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">while</span> <span style="color:#66d9ef">True</span>:
+</span></span><span style="display:flex;"><span>        value <span style="color:#f92672">=</span> <span style="color:#66d9ef">yield</span> i
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">if</span> value <span style="color:#f92672">is</span> <span style="color:#f92672">not</span> <span style="color:#66d9ef">None</span>:
+</span></span><span style="display:flex;"><span>            i <span style="color:#f92672">=</span> value
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">else</span>:
+</span></span><span style="display:flex;"><span>            i <span style="color:#f92672">+=</span> <span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>c <span style="color:#f92672">=</span> counter()
+</span></span><span style="display:flex;"><span>print(next(c))      <span style="color:#75715e"># 0</span>
+</span></span><span style="display:flex;"><span>print(c<span style="color:#f92672">.</span>send(<span style="color:#ae81ff">10</span>))   <span style="color:#75715e"># 10</span>
+</span></span><span style="display:flex;"><span>print(next(c))      <span style="color:#75715e"># 11</span>
+</span></span></code></pre></div><h3 id="14-生成器的优势">1.4 生成器的优势</h3>
+<ol>
+<li>内存效率：按需生成数据</li>
+<li>代码简洁：比迭代器的实现更简单</li>
+<li>状态保存：保存上次运行状态</li>
+</ol>
+<h2 id="2-迭代器iterator">2. 迭代器（Iterator）</h2>
+<h3 id="21-迭代器概念">2.1 迭代器概念</h3>
+<p>迭代器是一个可以记住遍历位置的对象，它必须实现<code>__iter__()</code>和<code>__next__()</code>方法。</p>
+<h3 id="22-可迭代对象与迭代器的区别">2.2 可迭代对象与迭代器的区别</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">from</span> collections.abc <span style="color:#f92672">import</span> Iterable, Iterator
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 可迭代对象示例</span>
+</span></span><span style="display:flex;"><span>print(isinstance([], Iterable))    <span style="color:#75715e"># True</span>
+</span></span><span style="display:flex;"><span>print(isinstance({}, Iterable))    <span style="color:#75715e"># True</span>
+</span></span><span style="display:flex;"><span>print(isinstance(<span style="color:#e6db74">&#39;abc&#39;</span>, Iterable)) <span style="color:#75715e"># True</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 转换为迭代器</span>
+</span></span><span style="display:flex;"><span>lst <span style="color:#f92672">=</span> [<span style="color:#ae81ff">1</span>, <span style="color:#ae81ff">2</span>, <span style="color:#ae81ff">3</span>]
+</span></span><span style="display:flex;"><span>iter_lst <span style="color:#f92672">=</span> iter(lst)
+</span></span><span style="display:flex;"><span>print(isinstance(iter_lst, Iterator))  <span style="color:#75715e"># True</span>
+</span></span></code></pre></div><h3 id="23-自定义迭代器">2.3 自定义迭代器</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">CountDown</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">__init__</span>(self, start):
+</span></span><span style="display:flex;"><span>        self<span style="color:#f92672">.</span>start <span style="color:#f92672">=</span> start
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">__iter__</span>(self):
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> self
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">__next__</span>(self):
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">if</span> self<span style="color:#f92672">.</span>start <span style="color:#f92672">&lt;=</span> <span style="color:#ae81ff">0</span>:
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">raise</span> <span style="color:#a6e22e">StopIteration</span>
+</span></span><span style="display:flex;"><span>        self<span style="color:#f92672">.</span>start <span style="color:#f92672">-=</span> <span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> self<span style="color:#f92672">.</span>start <span style="color:#f92672">+</span> <span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 使用自定义迭代器</span>
+</span></span><span style="display:flex;"><span>counter <span style="color:#f92672">=</span> CountDown(<span style="color:#ae81ff">5</span>)
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">for</span> num <span style="color:#f92672">in</span> counter:
+</span></span><span style="display:flex;"><span>    print(num)  <span style="color:#75715e"># 5, 4, 3, 2, 1</span>
+</span></span></code></pre></div><h2 id="3-闭包closure">3. 闭包（Closure）</h2>
+<h3 id="31-闭包的定义">3.1 闭包的定义</h3>
+<p>闭包是指延伸了作用域的函数，它可以访问定义函数时存在的非局部变量。</p>
+<h3 id="32-闭包的条件">3.2 闭包的条件</h3>
+<ol>
+<li>必须有内嵌函数</li>
+<li>内嵌函数必须引用外部函数的变量</li>
+<li>外部函数必须返回内嵌函数</li>
+</ol>
+<h3 id="33-闭包示例">3.3 闭包示例</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">make_averager</span>():
+</span></span><span style="display:flex;"><span>    count <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span>    total <span style="color:#f92672">=</span> <span style="color:#ae81ff">0</span>
+</span></span><span style="display:flex;"><span>    
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">averager</span>(new_value):
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">nonlocal</span> count, total
+</span></span><span style="display:flex;"><span>        count <span style="color:#f92672">+=</span> <span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>        total <span style="color:#f92672">+=</span> new_value
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> total <span style="color:#f92672">/</span> count
+</span></span><span style="display:flex;"><span>    
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> averager
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>avg <span style="color:#f92672">=</span> make_averager()
+</span></span><span style="display:flex;"><span>print(avg(<span style="color:#ae81ff">10</span>))  <span style="color:#75715e"># 10.0</span>
+</span></span><span style="display:flex;"><span>print(avg(<span style="color:#ae81ff">20</span>))  <span style="color:#75715e"># 15.0</span>
+</span></span><span style="display:flex;"><span>print(avg(<span style="color:#ae81ff">30</span>))  <span style="color:#75715e"># 20.0</span>
+</span></span></code></pre></div><h3 id="34-闭包中的变量作用域">3.4 闭包中的变量作用域</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">outer</span>(x):
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">inner</span>():
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">nonlocal</span> x  <span style="color:#75715e"># 使用nonlocal关键字修改外部变量</span>
+</span></span><span style="display:flex;"><span>        x <span style="color:#f92672">+=</span> <span style="color:#ae81ff">1</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> x
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> inner
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>counter <span style="color:#f92672">=</span> outer(<span style="color:#ae81ff">0</span>)
+</span></span><span style="display:flex;"><span>print(counter())  <span style="color:#75715e"># 1</span>
+</span></span><span style="display:flex;"><span>print(counter())  <span style="color:#75715e"># 2</span>
+</span></span></code></pre></div><h2 id="4-装饰器decorator">4. 装饰器（Decorator）</h2>
+<h3 id="41-装饰器基础">4.1 装饰器基础</h3>
+<p>装饰器是可调用的对象，它接收一个函数作为参数并返回一个函数，用于增强函数功能。</p>
+<h3 id="42-简单装饰器">4.2 简单装饰器</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> functools
+</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> time
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">timer</span>(func):
+</span></span><span style="display:flex;"><span>    <span style="color:#a6e22e">@functools.wraps</span>(func)  <span style="color:#75715e"># 保留原函数的元信息</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">wrapper</span>(<span style="color:#f92672">*</span>args, <span style="color:#f92672">**</span>kwargs):
+</span></span><span style="display:flex;"><span>        start <span style="color:#f92672">=</span> time<span style="color:#f92672">.</span>time()
+</span></span><span style="display:flex;"><span>        result <span style="color:#f92672">=</span> func(<span style="color:#f92672">*</span>args, <span style="color:#f92672">**</span>kwargs)
+</span></span><span style="display:flex;"><span>        end <span style="color:#f92672">=</span> time<span style="color:#f92672">.</span>time()
+</span></span><span style="display:flex;"><span>        print(<span style="color:#e6db74">f</span><span style="color:#e6db74">&#34;Function </span><span style="color:#e6db74">{</span>func<span style="color:#f92672">.</span>__name__<span style="color:#e6db74">}</span><span style="color:#e6db74"> took </span><span style="color:#e6db74">{</span>end<span style="color:#f92672">-</span>start<span style="color:#e6db74">}</span><span style="color:#e6db74"> seconds&#34;</span>)
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> result
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> wrapper
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">@timer</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">slow_function</span>(n):
+</span></span><span style="display:flex;"><span>    time<span style="color:#f92672">.</span>sleep(n)
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> n
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>slow_function(<span style="color:#ae81ff">1</span>)  <span style="color:#75715e"># Function slow_function took 1.0 seconds</span>
+</span></span></code></pre></div><h3 id="43-带参数的装饰器">4.3 带参数的装饰器</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">repeat</span>(times):
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">decorator</span>(func):
+</span></span><span style="display:flex;"><span>        <span style="color:#a6e22e">@functools.wraps</span>(func)
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">wrapper</span>(<span style="color:#f92672">*</span>args, <span style="color:#f92672">**</span>kwargs):
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">for</span> _ <span style="color:#f92672">in</span> range(times):
+</span></span><span style="display:flex;"><span>                result <span style="color:#f92672">=</span> func(<span style="color:#f92672">*</span>args, <span style="color:#f92672">**</span>kwargs)
+</span></span><span style="display:flex;"><span>            <span style="color:#66d9ef">return</span> result
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> wrapper
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> decorator
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">@repeat</span>(<span style="color:#ae81ff">3</span>)
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">greet</span>(name):
+</span></span><span style="display:flex;"><span>    print(<span style="color:#e6db74">f</span><span style="color:#e6db74">&#34;Hello, </span><span style="color:#e6db74">{</span>name<span style="color:#e6db74">}</span><span style="color:#e6db74">&#34;</span>)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>greet(<span style="color:#e6db74">&#34;World&#34;</span>)  <span style="color:#75715e"># 打印三次 Hello, World</span>
+</span></span></code></pre></div><h3 id="44-类装饰器">4.4 类装饰器</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Singleton</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">__init__</span>(self, cls):
+</span></span><span style="display:flex;"><span>        self<span style="color:#f92672">.</span>_cls <span style="color:#f92672">=</span> cls
+</span></span><span style="display:flex;"><span>        self<span style="color:#f92672">.</span>_instance <span style="color:#f92672">=</span> <span style="color:#66d9ef">None</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">__call__</span>(self, <span style="color:#f92672">*</span>args, <span style="color:#f92672">**</span>kwargs):
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">if</span> self<span style="color:#f92672">.</span>_instance <span style="color:#f92672">is</span> <span style="color:#66d9ef">None</span>:
+</span></span><span style="display:flex;"><span>            self<span style="color:#f92672">.</span>_instance <span style="color:#f92672">=</span> self<span style="color:#f92672">.</span>_cls(<span style="color:#f92672">*</span>args, <span style="color:#f92672">**</span>kwargs)
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">return</span> self<span style="color:#f92672">.</span>_instance
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#a6e22e">@Singleton</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Database</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">__init__</span>(self):
+</span></span><span style="display:flex;"><span>        print(<span style="color:#e6db74">&#34;数据库连接创建&#34;</span>)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 测试单例模式</span>
+</span></span><span style="display:flex;"><span>db1 <span style="color:#f92672">=</span> Database()
+</span></span><span style="display:flex;"><span>db2 <span style="color:#f92672">=</span> Database()
+</span></span><span style="display:flex;"><span>print(db1 <span style="color:#f92672">is</span> db2)  <span style="color:#75715e"># True</span>
+</span></span></code></pre></div><h2 id="5-最佳实践与注意事项">5. 最佳实践与注意事项</h2>
+<h3 id="51-生成器最佳实践">5.1 生成器最佳实践</h3>
+<ul>
+<li>处理大数据集时优先使用生成器</li>
+<li>注意捕获StopIteration异常</li>
+<li>合理使用send()方法进行双向通信</li>
+</ul>
+<h3 id="52-迭代器使用建议">5.2 迭代器使用建议</h3>
+<ul>
+<li>优先使用for循环而不是手动调用next()</li>
+<li>实现自定义迭代器时记得同时实现__iter__和__next__方法</li>
+<li>注意处理迭代完成的情况</li>
+</ul>
+<h3 id="53-闭包使用技巧">5.3 闭包使用技巧</h3>
+<ul>
+<li>谨慎使用nonlocal关键字</li>
+<li>注意闭包占用的内存资源</li>
+<li>合理利用闭包实现数据隐藏</li>
+</ul>
+<h3 id="54-装饰器编写原则">5.4 装饰器编写原则</h3>
+<ul>
+<li>保持装饰器的通用性</li>
+<li>使用functools.wraps保留原函数信息</li>
+<li>考虑装饰器的性能影响</li>
+</ul></div>
+    </article>
+  </main>
+
+      </div>
+      <footer>
+  <hr />
+  
+  <p class="copyright">
+    Copyright © 2026
+    <a href="https://sunnnnner.github.io/"><strong>Blog Author</strong></a>.
+    This work is licensed under the
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> license.
+  </p>
+  <p class="builtWith">
+    备案号:
+    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2022023134号-1</a>
+  </p>
+</footer>
+
+    </div>
+  </body>
+</html>

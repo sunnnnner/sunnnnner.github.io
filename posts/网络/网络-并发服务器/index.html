@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="学无止境,hugo,python,go,java,linux,mysql,redis,nginx,git,github,linux,mysql,redis,nginx,git,github,微服务,个人博客"
+  />
+  
+    
+      <title>网络-并发服务器 | 学无止境</title>
+    
+  
+  <link rel="stylesheet" href="/css/reset.css"/>
+  <link rel="stylesheet" href="/css/font.css"/>
+  <link rel="stylesheet" href="/css/smigle.css"/>
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+</head>
+
+  <body>
+    <div id="root">
+      <header>
+  <div id="brand">
+    <a class="icon-link" href="https://sunnnnner.github.io/">
+      <img
+        class="icon"
+        src="/images/brandIcon.svg"
+      />
+    </a>
+    <div class="text">
+      <a href="https://sunnnnner.github.io/"><h1>学无止境</h1></a>
+      <h3>少年辛苦终身事,莫向光阴惰寸功。——唐·杜荀鹤《题弟侄书堂》</h3>
+    </div>
+  </div>
+  <nav>
+    
+      
+        
+        <a href="/posts/"><b>主页</b></a>
+      
+         | 
+        <a href="/categories/"><b>类别</b></a>
+      
+         | 
+        <a href="/tags/"><b>标签</b></a>
+      
+    
+  </nav>
+  <hr />
+</header>
+
+      <div id="content">
+        
+  <main>
+    <article>
+      <h1 class="title">网络-并发服务器</h1>
+      
+      <div class="post-meta">
+  <strong>
+    <span>Posted on</span>
+    <time>12.07.2022</time>
+    <span>in</span>
+    
+      <a href="/categories/python">python</a>
+  </strong>
+  <span> • 288 words</span>
+  <span> • 2 minute read</span>
+  
+  
+    <div>
+      <span>Tags:</span>
+      
+        <a href="/tags/%E5%B9%B6%E5%8F%91">并发</a>
+    </div>
+  
+</div>
+
+      <div class="content"><h2 id="1-tcp服务器实现方案">1. TCP服务器实现方案</h2>
+<h3 id="11-基础tcp服务器阻塞模式">1.1 基础TCP服务器（阻塞模式）</h3>
+<pre tabindex="0"><code>
+import socket
+
+def create_tcp_server(host=&#39;127.0.0.1&#39;, port=8888):
+    # 创建TCP套接字
+    server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    
+    # 设置端口重用
+    server_socket.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+    
+    # 绑定地址
+    server_socket.bind((host, port))
+    
+    # 开始监听
+    server_socket.listen(5)
+    
+    return server_socket
+</code></pre><h3 id="12-非阻塞模式">1.2 非阻塞模式</h3>
+<pre tabindex="0"><code>
+# 设置非阻塞模式
+server_socket.setblocking(False)
+
+try:
+    client_socket, client_addr = server_socket.accept()
+except BlockingIOError:
+    pass  # 没有新连接时继续执行
+</code></pre><h3 id="13-select模式">1.3 Select模式</h3>
+<pre tabindex="0"><code>
+import select
+
+# 创建监听列表
+inputs = [server_socket]
+outputs = []
+
+while True:
+    readable, writable, exceptional = select.select(inputs, outputs, inputs)
+    
+    for sock in readable:
+        if sock is server_socket:
+            client_socket, client_addr = sock.accept()
+            inputs.append(client_socket)
+        else:
+            try:
+                data = sock.recv(1024)
+                if data:
+                    # 处理数据
+                    pass
+                else:
+                    inputs.remove(sock)
+                    sock.close()
+            except Exception:
+                inputs.remove(sock)
+                sock.close()
+</code></pre><h3 id="14-poll模式">1.4 Poll模式</h3>
+<pre tabindex="0"><code>
+import select
+
+# 创建poll对象
+poll_obj = select.poll()
+
+# 注册服务器套接字
+poll_obj.register(server_socket.fileno(), select.POLLIN)
+
+while True:
+    events = poll_obj.poll()
+    for fd, event in events:
+        if fd == server_socket.fileno():
+            client_socket, client_addr = server_socket.accept()
+            poll_obj.register(client_socket.fileno(), select.POLLIN)
+</code></pre><h3 id="15-epoll模式">1.5 Epoll模式</h3>
+<pre tabindex="0"><code>
+import select
+
+# 创建epoll对象
+epoll = select.epoll()
+
+# 注册服务器套接字
+epoll.register(server_socket.fileno(), select.EPOLLIN)
+
+while True:
+    events = epoll.poll()
+    for fd, event in events:
+        if fd == server_socket.fileno():
+            client_socket, client_addr = server_socket.accept()
+            epoll.register(client_socket.fileno(), select.EPOLLIN)
+</code></pre><h2 id="2-io多路复用对比">2. IO多路复用对比</h2>
+<table>
+	<thead>
+			<tr>
+					<th>特性</th>
+					<th>Select</th>
+					<th>Poll</th>
+					<th>Epoll</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>连接数限制</td>
+					<td>1024</td>
+					<td>无限制</td>
+					<td>无限制</td>
+			</tr>
+			<tr>
+					<td>检测方式</td>
+					<td>轮询</td>
+					<td>轮询</td>
+					<td>事件通知</td>
+			</tr>
+			<tr>
+					<td>效率</td>
+					<td>低</td>
+					<td>中</td>
+					<td>高</td>
+			</tr>
+			<tr>
+					<td>系统支持</td>
+					<td>全平台</td>
+					<td>Linux</td>
+					<td>Linux</td>
+			</tr>
+	</tbody>
+</table>
+<h2 id="3-文件描述符">3. 文件描述符</h2>
+<h3 id="31-基本概念">3.1 基本概念</h3>
+<ul>
+<li>文件描述符是非负整数</li>
+<li>是内核维护的文件记录表索引</li>
+<li>Linux/Unix特有概念</li>
+</ul>
+<h3 id="32-标准文件描述符">3.2 标准文件描述符</h3>
+<pre tabindex="0"><code>
+import sys
+
+# 标准输入
+stdin_fd = sys.stdin.fileno()  # 0
+
+# 标准输出
+stdout_fd = sys.stdout.fileno()  # 1
+
+# 标准错误
+stderr_fd = sys.stderr.fileno()  # 2
+</code></pre><h2 id="4-协程">4. 协程</h2>
+<h3 id="41-基本概念">4.1 基本概念</h3>
+<ul>
+<li>微线程/纤程</li>
+<li>用户态的轻量级线程</li>
+<li>程序员自主控制的并发单元</li>
+</ul>
+<h3 id="42-特点对比">4.2 特点对比</h3>
+<table>
+	<thead>
+			<tr>
+					<th>特性</th>
+					<th>线程</th>
+					<th>协程</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>切换成本</td>
+					<td>高</td>
+					<td>低</td>
+			</tr>
+			<tr>
+					<td>调度方式</td>
+					<td>系统调度</td>
+					<td>用户调度</td>
+			</tr>
+			<tr>
+					<td>并发性能</td>
+					<td>中</td>
+					<td>高</td>
+			</tr>
+			<tr>
+					<td>编程复杂度</td>
+					<td>中</td>
+					<td>较高</td>
+			</tr>
+	</tbody>
+</table>
+<h3 id="43-适用场景">4.3 适用场景</h3>
+<pre tabindex="0"><code>
+# IO密集型任务
+async def io_task():
+    await asyncio.sleep(1)
+    # IO操作
+
+# 计算密集型任务（不推荐）
+def cpu_task():
+    for i in range(1000000):
+        # 计算操作
+        pass
+</code></pre><h3 id="44-最佳实践">4.4 最佳实践</h3>
+<ol>
+<li>IO密集型任务优先使用协程</li>
+<li>计算密集型任务使用多进程</li>
+<li>避免协程中包含阻塞操作</li>
+<li>合理设计协程调度策略</li>
+</ol>
+<h2 id="5-性能优化建议">5. 性能优化建议</h2>
+<h3 id="51-网络服务器">5.1 网络服务器</h3>
+<ol>
+<li>使用适合的IO多路复用机制</li>
+<li>合理设置缓冲区大小</li>
+<li>实现超时机制</li>
+<li>做好错误处理</li>
+</ol>
+<h3 id="52-并发处理">5.2 并发处理</h3>
+<ol>
+<li>IO密集型：协程 &gt; 多线程 &gt; 多进程</li>
+<li>CPU密集型：多进程 &gt; 多线程 &gt; 协程</li>
+<li>混合场景：考虑多进程+协程的方案</li>
+</ol></div>
+    </article>
+  </main>
+
+      </div>
+      <footer>
+  <hr />
+  
+  <p class="copyright">
+    Copyright © 2026
+    <a href="https://sunnnnner.github.io/"><strong>Blog Author</strong></a>.
+    This work is licensed under the
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> license.
+  </p>
+  <p class="builtWith">
+    备案号:
+    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2022023134号-1</a>
+  </p>
+</footer>
+
+    </div>
+  </body>
+</html>

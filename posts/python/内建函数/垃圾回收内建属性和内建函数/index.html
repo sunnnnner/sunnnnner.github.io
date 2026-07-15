@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="学无止境,hugo,python,go,java,linux,mysql,redis,nginx,git,github,linux,mysql,redis,nginx,git,github,微服务,个人博客"
+  />
+  
+    
+      <title>Python内存管理与垃圾回收机制详解 | 学无止境</title>
+    
+  
+  <link rel="stylesheet" href="/css/reset.css"/>
+  <link rel="stylesheet" href="/css/font.css"/>
+  <link rel="stylesheet" href="/css/smigle.css"/>
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="theme-color" content="#ffffff">
+</head>
+
+  <body>
+    <div id="root">
+      <header>
+  <div id="brand">
+    <a class="icon-link" href="https://sunnnnner.github.io/">
+      <img
+        class="icon"
+        src="/images/brandIcon.svg"
+      />
+    </a>
+    <div class="text">
+      <a href="https://sunnnnner.github.io/"><h1>学无止境</h1></a>
+      <h3>少年辛苦终身事,莫向光阴惰寸功。——唐·杜荀鹤《题弟侄书堂》</h3>
+    </div>
+  </div>
+  <nav>
+    
+      
+        
+        <a href="/posts/"><b>主页</b></a>
+      
+         | 
+        <a href="/categories/"><b>类别</b></a>
+      
+         | 
+        <a href="/tags/"><b>标签</b></a>
+      
+    
+  </nav>
+  <hr />
+</header>
+
+      <div id="content">
+        
+  <main>
+    <article>
+      <h1 class="title">Python内存管理与垃圾回收机制详解</h1>
+      
+      <div class="post-meta">
+  <strong>
+    <span>Posted on</span>
+    <time>12.07.2022</time>
+    <span>in</span>
+    
+      <a href="/categories/python">python</a>
+  </strong>
+  <span> • 344 words</span>
+  <span> • 2 minute read</span>
+  
+  
+</div>
+
+      <div class="content"><h1 id="垃圾回收">垃圾回收</h1>
+<hr>
+<ul>
+<li>GC(Garbage collection)垃圾回收</li>
+<li>python采用的是引用计数机制为主，标记-2清楚和分代收集（隔代回收，分代回收）两种机制
+为辅的策略</li>
+</ul>
+<h2 id="1-垃圾回收基础概念">1. 垃圾回收基础概念</h2>
+<h3 id="11-什么是垃圾回收">1.1 什么是垃圾回收</h3>
+<p>垃圾回收(Garbage Collection, GC)是一种自动内存管理机制，负责：</p>
+<ol>
+<li>为新生成的对象分配内存</li>
+<li>识别不再使用的对象（垃圾对象）</li>
+<li>回收垃圾对象占用的内存</li>
+</ol>
+<h3 id="12-python的垃圾回收策略">1.2 Python的垃圾回收策略</h3>
+<p>Python采用三种机制的组合：</p>
+<ul>
+<li>引用计数（主要机制）</li>
+<li>标记-清除（辅助机制）</li>
+<li>分代回收（辅助机制）</li>
+</ul>
+<h2 id="2-引用计数机制">2. 引用计数机制</h2>
+<h3 id="21-基本原理">2.1 基本原理</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> sys
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 创建对象</span>
+</span></span><span style="display:flex;"><span>x <span style="color:#f92672">=</span> <span style="color:#ae81ff">42</span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 查看引用计数</span>
+</span></span><span style="display:flex;"><span>print(sys<span style="color:#f92672">.</span>getrefcount(x))  <span style="color:#75715e"># 结果通常比预期大1，因为getrefcount本身会创建一个临时引用</span>
+</span></span></code></pre></div><h3 id="22-引用计数变化情况">2.2 引用计数变化情况</h3>
+<h4 id="引用计数增加的情况">引用计数增加的情况：</h4>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#75715e"># 1. 对象创建</span>
+</span></span><span style="display:flex;"><span>x <span style="color:#f92672">=</span> <span style="color:#e6db74">&#34;hello&#34;</span>  <span style="color:#75715e"># 计数1</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 2. 对象被引用</span>
+</span></span><span style="display:flex;"><span>y <span style="color:#f92672">=</span> x        <span style="color:#75715e"># 计数2</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 3. 作为参数传递</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">show</span>(obj):
+</span></span><span style="display:flex;"><span>    print(obj)
+</span></span><span style="display:flex;"><span>show(x)      <span style="color:#75715e"># 计数临时增加</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 4. 容器存储</span>
+</span></span><span style="display:flex;"><span>lst <span style="color:#f92672">=</span> [x, x]  <span style="color:#75715e"># 计数4</span>
+</span></span></code></pre></div><h4 id="引用计数减少的情况">引用计数减少的情况：</h4>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#75715e"># 1. 显式销毁</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">del</span> x         <span style="color:#75715e"># 计数-1</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 2. 引用被覆盖</span>
+</span></span><span style="display:flex;"><span>x <span style="color:#f92672">=</span> <span style="color:#ae81ff">100</span>       <span style="color:#75715e"># 原对象计数-1</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 3. 离开作用域</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">scope_test</span>():
+</span></span><span style="display:flex;"><span>    local_var <span style="color:#f92672">=</span> <span style="color:#e6db74">&#34;test&#34;</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e"># 函数结束时，local_var引用计数-1</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 4. 从容器中移除</span>
+</span></span><span style="display:flex;"><span>lst<span style="color:#f92672">.</span>remove(x)  <span style="color:#75715e"># 计数-1</span>
+</span></span></code></pre></div><h3 id="23-引用计数的优缺点">2.3 引用计数的优缺点</h3>
+<p>优点：</p>
+<ul>
+<li>实时性高，对象可以立即被回收</li>
+<li>回收时间分散，避免程序暂停</li>
+<li>实现简单</li>
+</ul>
+<p>缺点：</p>
+<ul>
+<li>维护引用计数消耗资源</li>
+<li>无法处理循环引用</li>
+<li>需要额外的内存空间存储计数器</li>
+</ul>
+<h2 id="3-循环引用问题">3. 循环引用问题</h2>
+<h3 id="31-循环引用示例">3.1 循环引用示例</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">Node</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">__init__</span>(self):
+</span></span><span style="display:flex;"><span>        self<span style="color:#f92672">.</span>next <span style="color:#f92672">=</span> <span style="color:#66d9ef">None</span>
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 创建循环引用</span>
+</span></span><span style="display:flex;"><span>node1 <span style="color:#f92672">=</span> Node()
+</span></span><span style="display:flex;"><span>node2 <span style="color:#f92672">=</span> Node()
+</span></span><span style="display:flex;"><span>node1<span style="color:#f92672">.</span>next <span style="color:#f92672">=</span> node2
+</span></span><span style="display:flex;"><span>node2<span style="color:#f92672">.</span>next <span style="color:#f92672">=</span> node1
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 解除外部引用</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">del</span> node1
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">del</span> node2
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 此时虽然外部没有引用，但对象之间相互引用，不会被回收</span>
+</span></span></code></pre></div><h3 id="32-标记-清除机制">3.2 标记-清除机制</h3>
+<p>用于解决循环引用问题：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> gc
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 手动触发垃圾回收</span>
+</span></span><span style="display:flex;"><span>gc<span style="color:#f92672">.</span>collect()
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 启用垃圾回收调试信息</span>
+</span></span><span style="display:flex;"><span>gc<span style="color:#f92672">.</span>set_debug(gc<span style="color:#f92672">.</span>DEBUG_LEAK)
+</span></span></code></pre></div><h2 id="4-分代回收机制">4. 分代回收机制</h2>
+<h3 id="41-分代回收原理">4.1 分代回收原理</h3>
+<p>Python将对象分为三代：</p>
+<ul>
+<li>第0代：新创建的对象</li>
+<li>第1代：经过一次垃圾回收后存活的对象</li>
+<li>第2代：经过两次垃圾回收后存活的对象</li>
+</ul>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> gc
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 查看当前每代对象的数量</span>
+</span></span><span style="display:flex;"><span>print(gc<span style="color:#f92672">.</span>get_count())
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 查看垃圾回收阈值</span>
+</span></span><span style="display:flex;"><span>print(gc<span style="color:#f92672">.</span>get_threshold())  <span style="color:#75715e"># 默认(700, 10, 10)</span>
+</span></span></code></pre></div><h3 id="42-分代回收的触发条件">4.2 分代回收的触发条件</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#75715e"># 自定义垃圾回收阈值</span>
+</span></span><span style="display:flex;"><span>gc<span style="color:#f92672">.</span>set_threshold(<span style="color:#ae81ff">900</span>, <span style="color:#ae81ff">15</span>, <span style="color:#ae81ff">15</span>)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 手动触发特定代的垃圾回收</span>
+</span></span><span style="display:flex;"><span>gc<span style="color:#f92672">.</span>collect(<span style="color:#ae81ff">0</span>)  <span style="color:#75715e"># 只处理第0代</span>
+</span></span><span style="display:flex;"><span>gc<span style="color:#f92672">.</span>collect(<span style="color:#ae81ff">1</span>)  <span style="color:#75715e"># 处理第0代和第1代</span>
+</span></span><span style="display:flex;"><span>gc<span style="color:#f92672">.</span>collect(<span style="color:#ae81ff">2</span>)  <span style="color:#75715e"># 处理所有三代</span>
+</span></span></code></pre></div><h2 id="5-gc模块的高级特性">5. gc模块的高级特性</h2>
+<h3 id="51-gc模块主要功能">5.1 gc模块主要功能</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> gc
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 禁用自动垃圾回收</span>
+</span></span><span style="display:flex;"><span>gc<span style="color:#f92672">.</span>disable()
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 启用自动垃圾回收</span>
+</span></span><span style="display:flex;"><span>gc<span style="color:#f92672">.</span>enable()
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 查看是否启用</span>
+</span></span><span style="display:flex;"><span>print(gc<span style="color:#f92672">.</span>isenabled())
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 获取垃圾对象</span>
+</span></span><span style="display:flex;"><span>print(gc<span style="color:#f92672">.</span>garbage)
+</span></span></code></pre></div><h3 id="52-垃圾回收调试">5.2 垃圾回收调试</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#75715e"># 设置调试标志</span>
+</span></span><span style="display:flex;"><span>gc<span style="color:#f92672">.</span>set_debug(gc<span style="color:#f92672">.</span>DEBUG_LEAK <span style="color:#f92672">|</span> gc<span style="color:#f92672">.</span>DEBUG_STATS)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 创建循环引用</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">A</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">__init__</span>(self):
+</span></span><span style="display:flex;"><span>        self<span style="color:#f92672">.</span>b <span style="color:#f92672">=</span> <span style="color:#66d9ef">None</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">__del__</span>(self):
+</span></span><span style="display:flex;"><span>        print(<span style="color:#e6db74">&#34;A被销毁&#34;</span>)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">class</span> <span style="color:#a6e22e">B</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">__init__</span>(self):
+</span></span><span style="display:flex;"><span>        self<span style="color:#f92672">.</span>a <span style="color:#f92672">=</span> <span style="color:#66d9ef">None</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">def</span> <span style="color:#a6e22e">__del__</span>(self):
+</span></span><span style="display:flex;"><span>        print(<span style="color:#e6db74">&#34;B被销毁&#34;</span>)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>a <span style="color:#f92672">=</span> A()
+</span></span><span style="display:flex;"><span>b <span style="color:#f92672">=</span> B()
+</span></span><span style="display:flex;"><span>a<span style="color:#f92672">.</span>b <span style="color:#f92672">=</span> b
+</span></span><span style="display:flex;"><span>b<span style="color:#f92672">.</span>a <span style="color:#f92672">=</span> a
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 删除外部引用</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">del</span> a
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">del</span> b
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 手动触发回收</span>
+</span></span><span style="display:flex;"><span>gc<span style="color:#f92672">.</span>collect()
+</span></span></code></pre></div><h2 id="6-最佳实践与优化建议">6. 最佳实践与优化建议</h2>
+<h3 id="61-内存使用优化">6.1 内存使用优化</h3>
+<ol>
+<li>及时释放不需要的对象</li>
+<li>使用生成器处理大数据集</li>
+<li>避免创建不必要的循环引用</li>
+</ol>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#75715e"># 使用生成器处理大数据</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">number_generator</span>(n):
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">for</span> i <span style="color:#f92672">in</span> range(n):
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">yield</span> i
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 而不是</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">number_list</span>(n):
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">return</span> [i <span style="color:#66d9ef">for</span> i <span style="color:#f92672">in</span> range(n)]
+</span></span></code></pre></div><h3 id="62-垃圾回收调优">6.2 垃圾回收调优</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> gc
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># 对于内存敏感的应用</span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">optimize_gc</span>():
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e"># 调整垃圾回收阈值</span>
+</span></span><span style="display:flex;"><span>    gc<span style="color:#f92672">.</span>set_threshold(<span style="color:#ae81ff">900</span>, <span style="color:#ae81ff">15</span>, <span style="color:#ae81ff">15</span>)
+</span></span><span style="display:flex;"><span>    
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e"># 关闭自动垃圾回收</span>
+</span></span><span style="display:flex;"><span>    gc<span style="color:#f92672">.</span>disable()
+</span></span><span style="display:flex;"><span>    
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">try</span>:
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># 执行内存密集操作</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">pass</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">finally</span>:
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># 手动触发垃圾回收</span>
+</span></span><span style="display:flex;"><span>        gc<span style="color:#f92672">.</span>collect()
+</span></span><span style="display:flex;"><span>        <span style="color:#75715e"># 重新启用自动垃圾回收</span>
+</span></span><span style="display:flex;"><span>        gc<span style="color:#f92672">.</span>enable()
+</span></span></code></pre></div><h3 id="63-内存泄漏检测">6.3 内存泄漏检测</h3>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">import</span> gc
+</span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> weakref
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#66d9ef">def</span> <span style="color:#a6e22e">check_memory_leaks</span>():
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e"># 启用调试模式</span>
+</span></span><span style="display:flex;"><span>    gc<span style="color:#f92672">.</span>set_debug(gc<span style="color:#f92672">.</span>DEBUG_LEAK)
+</span></span><span style="display:flex;"><span>    
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e"># 强制回收</span>
+</span></span><span style="display:flex;"><span>    gc<span style="color:#f92672">.</span>collect()
+</span></span><span style="display:flex;"><span>    
+</span></span><span style="display:flex;"><span>    <span style="color:#75715e"># 检查未回收的对象</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#66d9ef">if</span> gc<span style="color:#f92672">.</span>garbage:
+</span></span><span style="display:flex;"><span>        print(<span style="color:#e6db74">f</span><span style="color:#e6db74">&#34;发现</span><span style="color:#e6db74">{</span>len(gc<span style="color:#f92672">.</span>garbage)<span style="color:#e6db74">}</span><span style="color:#e6db74">个无法回收的对象&#34;</span>)
+</span></span><span style="display:flex;"><span>        <span style="color:#66d9ef">for</span> obj <span style="color:#f92672">in</span> gc<span style="color:#f92672">.</span>garbage:
+</span></span><span style="display:flex;"><span>            print(type(obj))
+</span></span></code></pre></div></div>
+    </article>
+  </main>
+
+      </div>
+      <footer>
+  <hr />
+  
+  <p class="copyright">
+    Copyright © 2026
+    <a href="https://sunnnnner.github.io/"><strong>Blog Author</strong></a>.
+    This work is licensed under the
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> license.
+  </p>
+  <p class="builtWith">
+    备案号:
+    <a href="https://beian.miit.gov.cn/" target="_blank">京ICP备2022023134号-1</a>
+  </p>
+</footer>
+
+    </div>
+  </body>
+</html>
