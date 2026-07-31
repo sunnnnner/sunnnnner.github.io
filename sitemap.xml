@@ -2,14 +2,32 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://sunnnnner.github.io/tags/cargo/</loc>
+    <lastmod>2026-07-31T15:00:00+08:00</lastmod>
+  </url><url>
     <loc>https://sunnnnner.github.io/categories/</loc>
-    <lastmod>2026-07-15T10:14:02+08:00</lastmod>
+    <lastmod>2026-07-31T15:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://sunnnnner.github.io/posts/</loc>
+    <lastmod>2026-07-31T15:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://sunnnnner.github.io/categories/rust/</loc>
+    <lastmod>2026-07-31T15:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://sunnnnner.github.io/posts/rust/%E4%BC%98%E5%8C%96/rustcargo%E6%B8%85%E7%90%86%E6%97%A0%E7%94%A8%E7%89%88%E6%9C%AC%E4%B8%8E%E6%9E%84%E5%BB%BA%E7%BC%93%E5%AD%98/</loc>
+    <lastmod>2026-07-31T15:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://sunnnnner.github.io/tags/rustup/</loc>
+    <lastmod>2026-07-31T15:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://sunnnnner.github.io/tags/</loc>
+    <lastmod>2026-07-31T15:00:00+08:00</lastmod>
+  </url><url>
+    <loc>https://sunnnnner.github.io/</loc>
+    <lastmod>2026-07-31T15:00:00+08:00</lastmod>
   </url><url>
     <loc>https://sunnnnner.github.io/tags/git/</loc>
     <lastmod>2025-01-16T16:14:01+08:00</lastmod>
-  </url><url>
-    <loc>https://sunnnnner.github.io/posts/</loc>
-    <lastmod>2026-07-15T10:14:02+08:00</lastmod>
   </url><url>
     <loc>https://sunnnnner.github.io/categories/python/</loc>
     <lastmod>2026-07-15T10:14:02+08:00</lastmod>
@@ -19,12 +37,6 @@
   </url><url>
     <loc>https://sunnnnner.github.io/posts/python/%E8%BF%9B%E9%98%B6/python%E4%BB%A3%E7%A0%81%E5%AE%A1%E6%9F%A5%E7%9A%84git-hook%E5%AE%9E%E7%8E%B0%E6%8C%87%E5%8D%97/</loc>
     <lastmod>2025-01-16T16:14:01+08:00</lastmod>
-  </url><url>
-    <loc>https://sunnnnner.github.io/tags/</loc>
-    <lastmod>2026-07-15T10:14:02+08:00</lastmod>
-  </url><url>
-    <loc>https://sunnnnner.github.io/</loc>
-    <lastmod>2026-07-15T10:14:02+08:00</lastmod>
   </url><url>
     <loc>https://sunnnnner.github.io/categories/redis/</loc>
     <lastmod>2025-01-15T16:13:30+08:00</lastmod>
@@ -58,9 +70,6 @@
   </url><url>
     <loc>https://sunnnnner.github.io/tags/frp/</loc>
     <lastmod>2024-10-11T15:16:05+08:00</lastmod>
-  </url><url>
-    <loc>https://sunnnnner.github.io/categories/rust/</loc>
-    <lastmod>2024-07-04T13:49:59+08:00</lastmod>
   </url><url>
     <loc>https://sunnnnner.github.io/tags/tauri/</loc>
     <lastmod>2024-07-04T13:49:59+08:00</lastmod>

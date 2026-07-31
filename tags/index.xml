@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Wed, 15 Jul 2026 10:14:02 +0800</lastBuildDate>
+			<lastBuildDate>Fri, 31 Jul 2026 15:00:00 +0800</lastBuildDate>
 		
 			<atom:link href="https://sunnnnner.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Cargo</title>
+				<link>https://sunnnnner.github.io/tags/cargo/</link>
+				<pubDate>Fri, 31 Jul 2026 15:00:00 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/tags/cargo/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Rustup</title>
+				<link>https://sunnnnner.github.io/tags/rustup/</link>
+				<pubDate>Fri, 31 Jul 2026 15:00:00 +0800</pubDate>
+				<guid>https://sunnnnner.github.io/tags/rustup/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Git</title>
 				<link>https://sunnnnner.github.io/tags/git/</link>
